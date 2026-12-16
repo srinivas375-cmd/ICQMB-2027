@@ -2,10 +2,12 @@
   "name": "icqmb-2027",
   "private": true,
   "version": "1.0.0",
+  "packageManager": "npm@10.9.9",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:turbo": "turbo run build",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -18,6 +20,7 @@
     "@tailwindcss/vite": "^4.0.0",
     "@vitejs/plugin-react": "^4.3.4",
     "tailwindcss": "^4.0.0",
+    "turbo": "^2.11.15",
     "vite": "^6.0.7"
   }
 }
