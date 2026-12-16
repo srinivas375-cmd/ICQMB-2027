@@ -122,8 +122,8 @@ export function RegistrationPage() {
                 <div className="flex items-start gap-2.5">
                   <AlertCircle className="h-4 w-4 text-[#0b63b8] flex-shrink-0 mt-0.5" strokeWidth={1.5} />
                   <p className="leading-relaxed">
-                    Paper submissions for <strong className="text-[#111827]">{CONFERENCE_INFO.shortName}</strong> are{" "}
-                    <strong className="text-[#111827]">Open Now</strong> until October 9, 2027. Final registration
+                    Full paper submissions for <strong className="text-[#111827]">{CONFERENCE_INFO.shortName}</strong>{" "}
+                    close on <strong className="text-[#111827]">October 9, 2027</strong>. Final registration
                     fee amounts and payment instructions will be updated here upon notification of acceptance
                     (November 9, 2027).
                   </p>

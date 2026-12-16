@@ -22,7 +22,7 @@ export const CONFERENCE_INFO = {
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.299807443481!2d78.71923637493609!3d17.44535998345175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb76ea23dfa8d5%3A0x72d3ea7f454e19ea!2sVignana%20Bharathi%20Institute%20of%20Technology%20(VBIT)%20%7C%20Top%20Engineering%20Colleges%20In%20Telangana!5e0!3m2!1sen!2sin!4v1743510360000!5m2!1sen!2sin",
   mapLink: "https://maps.app.goo.gl/HycRYeAUyQ4kZLA36",
   announcement:
-    "1ST INTERNATIONAL CONFERENCE ICQMB 2027 · DECEMBER 28–29, 2027 AT NALANDA AUDITORIUM, VBIT, GHATKESAR, MEDCHAL · FULL PAPER SUBMISSION: OCTOBER 9, 2027",
+    "1ST INTERNATIONAL CONFERENCE ON ICQMB 2027 · DECEMBER 28–29, 2027 AT NALANDA AUDITORIUM, VBIT, GHATKESAR, MEDCHAL · FULL PAPER SUBMISSION: OCTOBER 9, 2027",
   socials: [
     { name: "Instagram", href: "https://www.instagram.com/vbithyd/" },
     { name: "LinkedIn", href: "https://www.linkedin.com/school/vignana-bharathi-institute-of-technology/" },
@@ -101,42 +101,35 @@ export const HOST_INSTITUTE_SLIDES = [
 
 export const IMPORTANT_DATES = [
   {
-    step: "1/6",
-    title: "Paper Submission Open",
-    date: "Open Now",
-    status: "Active",
-    description: "Online manuscript submission portal is open for original research papers",
-  },
-  {
-    step: "2/6",
+    step: "1/5",
     title: "Full Paper Submission",
     date: "October 9, 2027",
     status: "Deadline",
     description: "Final deadline for full paper submissions across all 4 conference tracks",
   },
   {
-    step: "3/6",
+    step: "2/5",
     title: "Notification of Acceptance",
     date: "November 9, 2027",
     status: "Milestone",
     description: "Peer-review decisions communicated to corresponding authors",
   },
   {
-    step: "4/6",
+    step: "3/5",
     title: "Registration of Accepted Papers",
     date: "November 19, 2027",
     status: "Deadline",
     description: "Registration deadline for authors of accepted manuscripts",
   },
   {
-    step: "5/6",
+    step: "4/5",
     title: "Camera-Ready Submissions",
     date: "November 29, 2027",
     status: "Deadline",
     description: "Deadline for final camera-ready formatted manuscript and copyright submission",
   },
   {
-    step: "6/6",
+    step: "5/5",
     title: "Conference Dates",
     date: "December 28–29, 2027",
     status: "Main Event",

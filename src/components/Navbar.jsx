@@ -84,10 +84,10 @@ export function Navbar() {
           >
             <div className="animate-marquee font-medium text-white/90 hover:text-white transition-colors">
               <span className="mr-12">
-                1st International Conference ICQMB 2027 · December 28–29, 2027 at Nalanda Auditorium, VBIT, Ghatkesar, Medchal · Full paper submission: October 9, 2027
+                1st International Conference on ICQMB 2027 · December 28–29, 2027 at Nalanda Auditorium, VBIT, Ghatkesar, Medchal · Full paper submission: October 9, 2027
               </span>
               <span className="mr-12">
-                1st International Conference ICQMB 2027 · December 28–29, 2027 at Nalanda Auditorium, VBIT, Ghatkesar, Medchal · Full paper submission: October 9, 2027
+                1st International Conference on ICQMB 2027 · December 28–29, 2027 at Nalanda Auditorium, VBIT, Ghatkesar, Medchal · Full paper submission: October 9, 2027
               </span>
             </div>
           </Link>

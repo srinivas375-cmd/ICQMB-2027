@@ -248,7 +248,7 @@ export function HomePage() {
                   key={item.step}
                   className={`rounded-2xl p-6 border transition-colors duration-150 ${
                     item.highlight
-                      ? "bg-[#0b63b8] text-white border-[#0b63b8]"
+                      ? "bg-[#0b63b8] text-white border-[#0b63b8] sm:col-span-2"
                       : "bg-[#f5f7fa] border-slate-900/10 hover:border-[#0b63b8]/40"
                   }`}
                 >
