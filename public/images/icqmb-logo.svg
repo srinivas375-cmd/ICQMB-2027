@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ICQMB 2027 International Conference Logo">
+  <defs>
+    <path id="topArc" d="M 38,120 A 82,82 0 1,1 202,120" />
+    <path id="bottomArc" d="M 32,124 A 88,88 0 0,0 208,124" />
+  </defs>
+
+  <circle cx="120" cy="120" r="116" fill="#ffffff" />
+  <circle cx="120" cy="120" r="110" fill="none" stroke="#0b63b8" stroke-width="4" />
+  <circle cx="120" cy="120" r="103" fill="none" stroke="#f27921" stroke-width="2.5" />
+  <circle cx="120" cy="120" r="68" fill="#f5f8fc" stroke="#0b63b8" stroke-width="2" />
+
+  <text fill="#0b63b8" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="2.2">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">ICQMB 2027</textPath>
+  </text>
+
+  <text fill="#4b5565" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">INTERNATIONAL CONFERENCE</textPath>
+  </text>
+
+  <!-- Dual-hemisphere circuit & quantum motif -->
+  <g transform="translate(120,116)">
+    <!-- Left Hemisphere (Blue) -->
+    <path d="M -4,-34 C -26,-34 -38,-18 -36,0 C -40,12 -32,26 -18,30 L -4,30 Z" fill="none" stroke="#0b63b8" stroke-width="2.8" stroke-linejoin="round" />
+    <path d="M -4,-20 L -18,-20 L -24,-10 M -4,-6 L -22,-6 M -4,8 L -18,8 L -24,18 M -14,20 L -4,20" fill="none" stroke="#0b63b8" stroke-width="2.2" stroke-linecap="round" />
+    <circle cx="-24" cy="-10" r="2.8" fill="#0b63b8" />
+    <circle cx="-22" cy="-6" r="2.8" fill="#0b63b8" />
+    <circle cx="-24" cy="18" r="2.8" fill="#0b63b8" />
+
+    <!-- Right Hemisphere (Orange) -->
+    <path d="M 4,-34 C 26,-34 38,-18 36,0 C 40,12 32,26 18,30 L 4,30 Z" fill="none" stroke="#f27921" stroke-width="2.8" stroke-linejoin="round" />
+    <path d="M 4,-20 L 18,-20 L 24,-10 M 4,-6 L 22,-6 M 4,8 L 18,8 L 24,18 M 14,20 L 4,20" fill="none" stroke="#f27921" stroke-width="2.2" stroke-linecap="round" />
+    <circle cx="24" cy="-10" r="2.8" fill="#f27921" />
+    <circle cx="22" cy="-6" r="2.8" fill="#f27921" />
+    <circle cx="24" cy="18" r="2.8" fill="#f27921" />
+
+    <!-- Quantum orbital rings -->
+    <ellipse cx="0" cy="-2" rx="48" ry="16" transform="rotate(-24)" fill="none" stroke="#0b63b8" stroke-width="2" opacity="0.85" />
+    <ellipse cx="0" cy="-2" rx="48" ry="16" transform="rotate(24)" fill="none" stroke="#f27921" stroke-width="2" opacity="0.85" />
+
+    <!-- Big data analytics bars -->
+    <rect x="-20" y="34" width="6" height="10" rx="1.5" fill="#0b63b8" />
+    <rect x="-11" y="30" width="6" height="14" rx="1.5" fill="#f27921" />
+    <rect x="-2" y="26" width="6" height="18" rx="1.5" fill="#0b63b8" />
+    <rect x="7" y="22" width="6" height="22" rx="1.5" fill="#f27921" />
+    <rect x="16" y="18" width="6" height="26" rx="1.5" fill="#0b63b8" />
+  </g>
+</svg>

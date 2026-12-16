@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600&display=swap");
+@import "tailwindcss";
+
+:root {
+  --icqmb-blue: #0b63b8;
+  --icqmb-orange: #f27921;
+  --ink-primary: #111827;
+  --ink-secondary: #4b5565;
+  --ink-muted: #6b7487;
+  --surface-page: #f5f7fa;
+  --surface-card: #ffffff;
+  --surface-raised: #eceff4;
+  --hairline: rgba(17, 24, 39, 0.08);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: var(--surface-page);
+  color: var(--ink-primary);
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: marquee 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}

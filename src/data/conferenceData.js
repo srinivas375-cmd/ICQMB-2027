@@ -1,0 +1,599 @@
+export const CONFERENCE_INFO = {
+  shortName: "ICQMB 2027",
+  prefix: "IC",
+  accent: "QMB",
+  year: "2027",
+  edition: "1st International Conference",
+  fullTitle:
+    "International Conference on Quantum-Enabled Machine Learning and Big Data Analytics for Data Science",
+  tagline: "Innovating for a Smarter Tomorrow",
+  dates: "December 28–29, 2027",
+  datesShort: "DECEMBER 28–29, 2027",
+  venueShort: "Nalanda Auditorium, VBIT, Ghatkesar, Medchal",
+  venueFull:
+    "Nalanda Auditorium, Vignana Bharathi Institute of Technology (Autonomous), Aushapur (V), Ghatkesar (M), Medchal-Malkajgiri, Telangana – 501301",
+  participationMode: "Hybrid Mode: Offline & Online",
+  phone: "+91 9295806674",
+  email: "icqmb2027@vbithyd.ac.in",
+  counselingCode: "VBIT",
+  department: "Dept. of CSE (Data Science), VBIT",
+  mapEmbedUrl:
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.299807443481!2d78.71923637493609!3d17.44535998345175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb76ea23dfa8d5%3A0x72d3ea7f454e19ea!2sVignana%20Bharathi%20Institute%20of%20Technology%20(VBIT)%20%7C%20Top%20Engineering%20Colleges%20In%20Telangana!5e0!3m2!1sen!2sin!4v1743510360000!5m2!1sen!2sin",
+  mapLink: "https://maps.app.goo.gl/HycRYeAUyQ4kZLA36",
+  announcement:
+    "1ST INTERNATIONAL CONFERENCE ICQMB 2027 · DECEMBER 28–29, 2027 AT NALANDA AUDITORIUM, VBIT, GHATKESAR, MEDCHAL · FULL PAPER SUBMISSION: OCTOBER 9, 2027",
+  socials: [
+    { name: "Instagram", href: "https://www.instagram.com/vbithyd/" },
+    { name: "LinkedIn", href: "https://www.linkedin.com/school/vignana-bharathi-institute-of-technology/" },
+    { name: "X", href: "https://x.com/vbithyd" },
+  ],
+};
+
+export const ACCREDITATIONS = [
+  { name: "AICTE", src: "/images/aicte.png", alt: "AICTE Approved" },
+  { name: "NBA", src: "/images/NBA.png", alt: "NBA Accredited" },
+  { name: "NAAC A+", src: "/images/NAAC.jpeg", alt: "NAAC A+ Grade" },
+  { name: "UGC", src: "/images/ugc.png", alt: "UGC Autonomous" },
+  { name: "JNTUH", src: "/images/JNTUH.png", alt: "Affiliated to JNTUH" },
+];
+
+export const HERO_SLIDES = [
+  {
+    src: "/images/night.jpg",
+    caption: "Vignana Bharathi Institute of Technology (Autonomous)",
+    subtitle: "Nalanda Auditorium & Academic Blocks, Ghatkesar, Medchal",
+  },
+  {
+    src: "/images/main.png",
+    caption: "VBIT Campus Panorama",
+    subtitle: "Accredited by NBA & NAAC with A+ Grade · Affiliated to JNTUH",
+  },
+  {
+    src: "/images/01.JPG",
+    caption: "Main Campus Building — VBIT",
+    subtitle: "Innovating for a Smarter Tomorrow",
+  },
+  {
+    src: "/images/05.JPG",
+    caption: "Conference Hall & Nalanda Auditorium",
+    subtitle: "ICQMB 2027 Venue · December 28–29, 2027",
+  },
+];
+
+export const HOST_INSTITUTE_SLIDES = [
+  {
+    title: "Campus",
+    subtitle: "Vignana Bharathi Institute of Technology (Autonomous) · Counseling Code: VBIT",
+    src: "/images/main.png",
+  },
+  {
+    title: "Main Campus Building",
+    subtitle: "Autonomous Engineering & Technology Hub · Aushapur, Ghatkesar",
+    src: "/images/01.JPG",
+  },
+  {
+    title: "Prathiba Block",
+    subtitle: "Lush green campus overview at Ghatkesar, Medchal",
+    src: "/images/02.jpg",
+  },
+  {
+    title: "Aakash Block",
+    subtitle: "Modern Computing & Research Laboratories",
+    src: "/images/03.JPG",
+  },
+  {
+    title: "Srujan Block",
+    subtitle: "Central Library & Innovation Facilities",
+    src: "/images/04.JPG",
+  },
+  {
+    title: "Conference Hall",
+    subtitle: "Nalanda Auditorium — Flagship Venue for ICQMB 2027",
+    src: "/images/05.JPG",
+  },
+  {
+    title: "Prashasan Block",
+    subtitle: "Administrative & Academic Governance Wing",
+    src: "/images/06.JPG",
+  },
+];
+
+export const IMPORTANT_DATES = [
+  {
+    step: "1/6",
+    title: "Paper Submission Open",
+    date: "Open Now",
+    status: "Active",
+    description: "Online manuscript submission portal is open for original research papers",
+  },
+  {
+    step: "2/6",
+    title: "Full Paper Submission",
+    date: "October 9, 2027",
+    status: "Deadline",
+    description: "Final deadline for full paper submissions across all 4 conference tracks",
+  },
+  {
+    step: "3/6",
+    title: "Notification of Acceptance",
+    date: "November 9, 2027",
+    status: "Milestone",
+    description: "Peer-review decisions communicated to corresponding authors",
+  },
+  {
+    step: "4/6",
+    title: "Registration of Accepted Papers",
+    date: "November 19, 2027",
+    status: "Deadline",
+    description: "Registration deadline for authors of accepted manuscripts",
+  },
+  {
+    step: "5/6",
+    title: "Camera-Ready Submissions",
+    date: "November 29, 2027",
+    status: "Deadline",
+    description: "Deadline for final camera-ready formatted manuscript and copyright submission",
+  },
+  {
+    step: "6/6",
+    title: "Conference Dates",
+    date: "December 28–29, 2027",
+    status: "Main Event",
+    description: "Two-day international conference at Nalanda Auditorium, VBIT, Ghatkesar, Medchal",
+    highlight: true,
+  },
+];
+
+export const TECHNICAL_TRACKS = [
+  {
+    id: "track-1",
+    code: "Track 1",
+    title: "Quantum Machine Learning Models and Architectures",
+    accent: "blue",
+    summary:
+      "Quantum neural networks, variational quantum circuits, quantum kernel methods, quantum generative models, and hybrid quantum-classical learning.",
+    topics: [
+      "Quantum Neural Networks",
+      "Variational Quantum Circuits",
+      "Quantum Kernel Methods",
+      "Quantum Generative Models",
+      "Hybrid Quantum-Classical Learning",
+    ],
+  },
+  {
+    id: "track-2",
+    code: "Track 2",
+    title: "Quantum Algorithms for Big Data Analytics",
+    accent: "orange",
+    summary:
+      "Quantum clustering, classification, regression, PCA, dimensionality reduction, and quantum linear algebra for large-scale data.",
+    topics: [
+      "Quantum Clustering, Classification & Regression",
+      "Quantum Principal Component Analysis (PCA)",
+      "Quantum Dimensionality Reduction",
+      "Quantum Linear Algebra for Large-Scale Data",
+    ],
+  },
+  {
+    id: "track-3",
+    code: "Track 3",
+    title: "Quantum Optimization and Annealing for Data Science",
+    accent: "blue",
+    summary:
+      "QAOA, quantum annealing, combinatorial optimization, feature selection, and hyperparameter tuning.",
+    topics: [
+      "Quantum Approximate Optimization Algorithm (QAOA)",
+      "Quantum Annealing",
+      "Combinatorial Optimization",
+      "Feature Selection & Hyperparameter Optimization",
+    ],
+  },
+  {
+    id: "track-4",
+    code: "Track 4",
+    title: "Applications in Smart Systems, Cybersecurity, and Sustainability",
+    accent: "orange",
+    summary:
+      "IoT and smart cities, anomaly and intrusion detection, climate and energy analytics, materials science, NLP, and computer vision.",
+    topics: [
+      "IoT and Smart Cities",
+      "Anomaly and Intrusion Detection",
+      "Climate and Energy Analytics",
+      "Materials Science",
+      "NLP and Computer Vision",
+    ],
+  },
+];
+
+export const COMMITTEE_GROUPS = [
+  {
+    id: "chief-patrons",
+    title: "Chief Patrons",
+    badge: "Leadership",
+    members: [
+      { name: "Dr. N. Goutham Rao", title: "Chairman, VBIT", image: "/images/Dr-N.-Goutham-Rao.jpg" },
+      { name: "Dr. G. Manohar Reddy", title: "Secretary, VBIT", image: "/images/Dr-G.-Manohar-Reddy.jpg" },
+    ],
+  },
+  {
+    id: "patrons",
+    title: "Patrons",
+    badge: "Executive Leadership",
+    members: [
+      { name: "Dr. P. V. S. Srinivas", title: "Principal, VBIT", image: "/images/pvs.jpg" },
+      { name: "Dr. Y. V. S. S. S. V. Prasada Rao", title: "Director, VBIT", image: "/images/prasad.jpg" },
+    ],
+  },
+  {
+    id: "conference-chair",
+    title: "Conference Chair",
+    badge: "Program Leadership",
+    members: [
+      { name: "Dr. Y. Raju", title: "HoD – C.S.E. (DS), VBIT", image: "/images/y-raju.jpg" },
+    ],
+  },
+  {
+    id: "organizing",
+    title: "Organizing Committee",
+    badge: "Department of C.S.E. (Data Science)",
+    members: [
+      { name: "Dr. P. Punitha", title: "Organizing Committee, VBIT" },
+      { name: "Dr. N. Arjun", title: "Organizing Committee, VBIT" },
+      { name: "Dr. R. Sasikala", title: "Organizing Committee, VBIT" },
+      { name: "Dr. A. Venkata Vamshi Krishna", title: "Organizing Committee, VBIT" },
+      { name: "Mrs. S. AdiLakshmi", title: "Organizing Committee, VBIT" },
+      { name: "Mr. V. Raju", title: "Organizing Committee, VBIT" },
+      { name: "Mr. B. Venkanna", title: "Organizing Committee, VBIT" },
+      { name: "Mr. P. Karunakar Reddy", title: "Organizing Committee, VBIT" },
+      { name: "Mrs. K. Spandana", title: "Organizing Committee, VBIT" },
+      { name: "Mr. S. Vamshi Krushna", title: "Organizing Committee, VBIT" },
+    ],
+  },
+  {
+    id: "steering",
+    title: "Steering Committee",
+    badge: "HoDs, CoE & Directors",
+    members: [
+      { name: "Dr. Dara Raju", title: "HoD – C.S.E., VBIT" },
+      { name: "Dr. K. Shirisha Reddy", title: "HoD – C.S.E. (A.I. & M.L.), VBIT" },
+      { name: "Dr. Polasi Sushma", title: "HoD – C.S.E. (Cyber Security), VBIT" },
+      { name: "Dr. G. Swamy", title: "HoD – C.S.B.S., VBIT" },
+      { name: "Dr. V. Sridhar Reddy", title: "HoD – I.T., VBIT" },
+      { name: "Dr. U. Rama Krishna", title: "HoD – C.E., VBIT" },
+      { name: "Dr. K. Neelima", title: "HoD – E.E.E., VBIT" },
+      { name: "Dr. P. Kishore Kumar", title: "HoD – M.E., VBIT" },
+      { name: "Dr. U. Poorna Lakshmi", title: "HoD – E.C.E., VBIT" },
+      { name: "Dr. P. Kalyani", title: "HoD – F.M.E., VBIT" },
+      { name: "Dr. G. Padmaja", title: "HoD – M.B.A., VBIT" },
+      { name: "Dr. B. Satish Kumar", title: "C.o.E. – M.E., VBIT" },
+      { name: "Dr. Sundeep Siddula", title: "Director – R&D, VBIT" },
+      { name: "Mr. K. Naresh Kumar", title: "Director – IQAC, VBIT" },
+    ],
+  },
+  {
+    id: "intl-advisory",
+    title: "International Advisory Board",
+    badge: "Global Experts",
+    members: [
+      {
+        name: "Prof. Vijay Varadharajan",
+        title: "Chair Professor Emeritus & Director, ACSRC, University of Newcastle, Australia",
+      },
+      {
+        name: 'Prof. Jeyakesavan "Jey" Veerasamy',
+        title: "Professor of Instruction in CS & Director, CS Outreach, University of Texas at Dallas, USA",
+      },
+      {
+        name: "Dr. Prasad Chetti",
+        title: "Program Director & Associate Professor of IT, Dallas Baptist University, USA",
+      },
+    ],
+  },
+  {
+    id: "nat-advisory",
+    title: "National Advisory Board",
+    badge: "Indian Academia & Industry",
+    members: [
+      { name: "Dr. V. Kamakshi Prasad", title: "Senior Professor, JNTUH, Hyderabad" },
+      {
+        name: "Prof. Sandeep Kumar Shukla",
+        title: "Professor, Cyber Security Center (IIIT Hyderabad) · Former HoD CSE, IIT Kanpur",
+      },
+      {
+        name: "Dr. Sarma Venkataraman",
+        title: "Former Group Director, ISRO / ADRIN, Hyderabad · Former Director, C.R. Rao AIMSCS",
+      },
+      {
+        name: "Dr. Satyanarayana Vollala",
+        title: "Associate Professor, Dept. of CSE, IIIT Naya Raipur (IIIT-NR)",
+      },
+      {
+        name: "Akshay Kumar Kothuri",
+        title: "Program Manager & Manager – Academic Relations, SmartBridge, Hyderabad",
+      },
+    ],
+  },
+];
+
+export const PUBLICATION_PARTNERS = [
+  {
+    name: "Clarivate Web of Science",
+    src: "/images/partner-wos-hq.jpg",
+    role: "Indexing Partner",
+    detail:
+      "Published proceedings are submitted for consideration for indexing in the Web of Science, subject to applicable evaluation criteria and indexing policies.",
+  },
+  {
+    name: "Atlantis Press (Part of Springer Nature)",
+    src: "/images/partner-atlantis.png",
+    role: "Proceedings Publisher",
+    detail:
+      "Accepted and presented papers are considered for open-access conference proceedings (Advances in Intelligent Systems and Research), published with an ISBN.",
+  },
+  {
+    name: "Springer",
+    src: "/images/partner-springer.svg",
+    role: "Technical & Review Platform",
+    detail:
+      "Manuscript submission and peer-review workflows follow Springer / Atlantis Press editorial quality and ethical standards.",
+  },
+];
+
+export const KEYNOTE_SPEAKERS = {
+  international: [
+    {
+      name: "Prof. Vijay Varadharajan",
+      initials: "VV",
+      affiliation:
+        "Chair Professor Emeritus & Director, Advanced Cyber Security Engineering Research Centre (ACSRC), University of Newcastle, Australia",
+      tag: "International Keynote",
+      expertise: [
+        "Cyber Security",
+        "Trustworthy Machine Learning",
+        "Federated Learning Robustness",
+        "Critical Infrastructure Security",
+      ],
+      bio: "Former Global Innovation Chair Professor in Cyber Security and Worldwide Head of Security Research at HP Labs (Bristol, UK). Leads research in trustworthy AI, intrusion detection, and cloud/network security.",
+    },
+    {
+      name: 'Prof. Jeyakesavan "Jey" Veerasamy',
+      initials: "JV",
+      affiliation:
+        "Professor of Instruction in Computer Science & Director, Center for CS Education & Outreach, University of Texas at Dallas (UT Dallas), USA",
+      tag: "International Keynote",
+      expertise: ["CS Education & Outreach", "Software Engineering", "Applied Computing"],
+      bio: "Leads CS education and outreach initiatives at UT Dallas, bringing extensive software engineering experience and academic mentorship to students and researchers.",
+    },
+    {
+      name: "Dr. Prasad Chetti",
+      initials: "PC",
+      affiliation:
+        "Program Director & Associate Professor of Information Technology, College of Business, Dallas Baptist University (DBU), USA",
+      tag: "International Keynote",
+      expertise: [
+        "Artificial Intelligence",
+        "Machine Learning & Data Science",
+        "Computational Biology",
+        "Correlation Networks & Clustering",
+      ],
+      bio: "Ph.D. in IT (University of Nebraska-Omaha) and M.Tech. from IIT Guwahati. Over two decades of teaching and NSF-funded research in ML, data science, and complex network analysis.",
+    },
+  ],
+  national: [
+    {
+      name: "Prof. Sandeep Kumar Shukla",
+      initials: "SS",
+      affiliation:
+        "Professor, Cyber Security Center (IIIT Hyderabad) · Former Head of CSE, IIT Kanpur",
+      tag: "National Keynote",
+      expertise: [
+        "Cyber Security",
+        "Blockchain Technology",
+        "Formal Methods",
+        "Embedded & Cyber-Physical Systems",
+      ],
+      bio: "Former Poonam & Prabhu Goel Chair Professor at IIT Kanpur and coordinator of the National Blockchain Project & C3i Hub (DST). Published 300+ peer-reviewed papers and authored 12 books.",
+    },
+    {
+      name: "Dr. Sarma Venkataraman",
+      initials: "SV",
+      affiliation:
+        "Former Group Director (Systems Engineering Group), ISRO / ADRIN, Hyderabad · Former Director, C.R. Rao AIMSCS",
+      tag: "National Keynote",
+      expertise: ["Artificial Intelligence", "Cybersecurity", "Cryptography", "Remote Sensing"],
+      bio: "Computer scientist and researcher with 36+ years of experience leading AI methods for satellite image processing, cryptographic security solutions, and defense electronics research.",
+    },
+    {
+      name: "Dr. Satyanarayana Vollala",
+      initials: "SV",
+      affiliation:
+        "Associate Professor, Dept. of CSE, Dr. SPM International Institute of Information Technology, Naya Raipur (IIIT-NR)",
+      tag: "National Keynote",
+      expertise: ["Computer Science & Engineering", "Network & Information Security"],
+      bio: "Ph.D. from National Institute of Technology, Tiruchirappalli (NIT-T); active researcher and faculty member at IIIT Naya Raipur.",
+    },
+    {
+      name: "Akshay Kumar Kothuri",
+      initials: "AK",
+      affiliation:
+        "Program Manager & Manager – Academic Relations, SmartBridge Educational Services Pvt. Ltd., Hyderabad",
+      tag: "Industry Partner Speaker",
+      expertise: ["Academic Relations", "GenAI Hackathons", "AI & Embedded Systems"],
+      bio: "Leads academic relations and student innovation programs including SmartBridge GenAI initiatives across universities.",
+    },
+  ],
+};
+
+export const REGISTRATION_FEES = [
+  { category: "UG / PG Students & Full-Time Research Scholars", indian: "To be announced", foreign: "To be announced" },
+  { category: "Academic Faculty & Scientists", indian: "To be announced", foreign: "To be announced" },
+  { category: "Industry Professionals & R&D Delegates", indian: "To be announced", foreign: "To be announced" },
+  { category: "Listeners / Non-Author Attendees", indian: "To be announced", foreign: "To be announced" },
+];
+
+export const GUIDELINES_CONTENT = {
+  author: {
+    badge: "ICQMB 2027 · For Authors",
+    title: "Author",
+    highlight: "Guidelines",
+    subtitle: "Submission Process, Manuscript Preparation & Ethics Policy",
+    intro:
+      "Please read these instructions carefully before preparing and submitting your manuscript to ICQMB 2027. All submissions follow Atlantis Press / Springer Nature editorial and misconduct policies.",
+    publisherLink: {
+      label: "Publisher Guidelines (Atlantis Press / Springer Nature)",
+      href: "https://www.atlantis-press.com/policies",
+    },
+    steps: [
+      {
+        step: "1",
+        title: "Prepare",
+        body: "Format your paper using the publisher's template (Atlantis Press / Springer Nature). Papers must be in English and submitted as a PDF.",
+      },
+      {
+        step: "2",
+        title: "Submit",
+        body: "Upload your manuscript through the online submission and peer-review system and complete all author and affiliation details.",
+      },
+      {
+        step: "3",
+        title: "Review",
+        body: "Every submission receives at least 3 independent peer reviews. Track the status of your manuscript throughout the review workflow.",
+      },
+      {
+        step: "4",
+        title: "Camera-Ready",
+        body: "After acceptance, complete registration, address reviewer comments, and upload the final camera-ready paper by the deadline.",
+      },
+    ],
+    sections: [
+      {
+        heading: "1. Length & Structure",
+        body: "The manuscript must be 8 to 12 pages formatted strictly using the Atlantis Press / Springer Nature template. Include title, abstract, keywords, methodology, results, and references.",
+      },
+      {
+        heading: "2. Originality & Plagiarism",
+        body: "Only original, unpublished work not under consideration elsewhere will be accepted. All papers are screened for plagiarism and self-plagiarism; similarity must remain within acceptable limits.",
+      },
+      {
+        heading: "3. Registration & Presentation",
+        body: "At least one author of each accepted paper must register and present the work — in person at Nalanda Auditorium, VBIT or online. Papers not presented may be excluded from the proceedings.",
+      },
+      {
+        heading: "4. Ethics & Conflicts",
+        body: "Authors must disclose funding sources and conflicts of interest, cite all prior work appropriately, and follow the publisher's ethics and misconduct policies.",
+      },
+      {
+        heading: "5. Refund and Cancellation Policy",
+        body: "A candidate once registered and having paid the registration fee is not allowed to cancel the registration. The registration fee, once paid, is strictly non-refundable under any circumstances.",
+      },
+    ],
+  },
+  editor: {
+    badge: "ICQMB 2027 · Editorial Governance",
+    title: "Editor",
+    highlight: "Guidelines",
+    subtitle: "Publication Ethics & Responsibilities of Track Chairs and Editors",
+    intro:
+      "Track chairs and proceedings editors uphold fair, unbiased, and timely evaluation across all submissions in Quantum-Enabled Machine Learning and Big Data Analytics for Data Science, in alignment with Atlantis Press / Springer Nature policies.",
+    publisherLink: {
+      label: "Publisher Ethics & Policies",
+      href: "https://www.atlantis-press.com/policies",
+    },
+    sections: [
+      {
+        heading: "1. Fair & Impartial Editorial Decisions",
+        body: "Editorial decisions are based strictly on technical depth, novelty, relevance to conference tracks, experimental validity, and clarity — free from bias or discrimination.",
+      },
+      {
+        heading: "2. Confidentiality of Manuscripts",
+        body: "Editors must treat every submitted manuscript as strictly confidential and disclose details only to assigned peer reviewers and program chairs.",
+      },
+      {
+        heading: "3. Disclosure & Conflict of Interest",
+        body: "Editors must recuse themselves from handling manuscripts where competitive, collaborative, financial, or institutional conflicts of interest exist.",
+      },
+      {
+        heading: "4. Investigation of Ethical Misconduct",
+        body: "Suspected plagiarism, self-plagiarism, duplicate submission, or data fabrication is investigated promptly under publisher misconduct procedures before proceedings publication.",
+      },
+    ],
+  },
+  reviewer: {
+    badge: "ICQMB 2027 · Peer Review Standards",
+    title: "Reviewer",
+    highlight: "Guidelines",
+    subtitle: "Ethical Conduct, Confidentiality & Independent Peer Assessment",
+    intro:
+      "Every ICQMB 2027 submission undergoes at least three independent peer reviews. Reviewers safeguard scientific rigor through objective, confidential, and constructive evaluation.",
+    publisherLink: {
+      label: "Publisher Peer-Review Policies",
+      href: "https://www.atlantis-press.com/policies",
+    },
+    sections: [
+      {
+        heading: "1. Confidentiality & Privileged Access",
+        body: "Manuscripts under review are confidential documents. Reviewers must not share, distribute, or use unpublished ideas or data in their own research.",
+      },
+      {
+        heading: "2. Standards of Objectivity",
+        body: "Reviews must be objective, evidence-based, and free from personal criticism, giving authors clear and actionable technical feedback.",
+      },
+      {
+        heading: "3. Acknowledgment of Sources & Plagiarism Alert",
+        body: "Reviewers should identify relevant uncited literature and immediately alert track chairs to any suspected overlap, duplicate publication, or plagiarism.",
+      },
+      {
+        heading: "4. Promptness & Conflict Recusal",
+        body: "Reviewers who lack domain expertise, face a conflict of interest, or cannot complete the review on time must notify the track chair immediately to excuse themselves.",
+      },
+    ],
+  },
+  reviewProcess: {
+    badge: "ICQMB 2027 · Quality Assurance & Awards",
+    title: "Review",
+    highlight: "Process",
+    subtitle: "Independent Multi-Reviewer Evaluation & Best Paper Award Guidelines",
+    intro:
+      "Every paper submitted to ICQMB 2027 receives at least three independent peer reviews to ensure technical quality, originality, and eligibility for proceedings publication and Best Paper Awards.",
+    publisherLink: {
+      label: "Atlantis Press / Springer Nature Policies",
+      href: "https://www.atlantis-press.com/policies",
+    },
+    sections: [
+      {
+        heading: "Stage 1: Plagiarism & Template Screening",
+        body: "Submissions are screened for plagiarism, self-plagiarism, and compliance with the 8–12 page Atlantis Press / Springer Nature formatting template.",
+      },
+      {
+        heading: "Stage 2: Minimum Three Independent Peer Reviews",
+        body: "Each eligible manuscript is evaluated by at least three independent domain reviewers assessing technical depth, novelty, methodology, results, and clarity.",
+      },
+      {
+        heading: "Stage 3: Track Chair & TPC Final Decision",
+        body: "The Technical Program Committee synthesizes reviewer reports and communicates acceptance, revision, or rejection decisions to authors.",
+      },
+      {
+        heading: "Best Paper Award: Eligibility & Selection",
+        body: "All original, unpublished papers accepted and presented at the conference are eligible (for student papers, the first author must be a student). Session chairs and judges score technical content, presentation quality, and communication; the highest-scoring paper in each track is considered for the Best Paper Award and recognized at the closing ceremony.",
+      },
+    ],
+    criteria: [
+      {
+        title: "Technical Depth & Novelty",
+        desc: "Originality of research contribution, theoretical formulation, and advancement over prior state of the art.",
+      },
+      {
+        title: "Relevance to Conference Themes",
+        desc: "Alignment with Quantum-Enabled Machine Learning, Big Data Analytics, Data Science, or Cyber/Edge tracks.",
+      },
+      {
+        title: "Methodology & Experimental Results",
+        desc: "Soundness of experimental design, baselines, datasets, and reproducible quantitative evaluation.",
+      },
+      {
+        title: "Clarity & Practical Impact",
+        desc: "Quality of scientific writing, presentation clarity, and real-world engineering or academic impact.",
+      },
+    ],
+  },
+};
