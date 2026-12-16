@@ -9,16 +9,9 @@ export function TracksPage() {
     <div className="min-h-screen bg-[#f5f7fa] py-12 sm:py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Reveal className="text-center mb-12">
-          <p className="text-xs font-medium text-[#6b7487] mb-2">
-            Call for papers · Technical tracks
-          </p>
-          <h1 className="text-3xl sm:text-4xl font-semibold text-[#111827] tracking-tight mb-3">
+          <h1 className="text-3xl sm:text-4xl font-semibold text-[#111827] tracking-tight">
             Technical <span className="text-[#0b63b8]">Tracks</span>
           </h1>
-          <p className="text-sm sm:text-base text-[#4b5565] max-w-3xl mx-auto">
-            ICQMB 2027 invites original research papers across six focused tracks in Quantum-Enabled
-            Machine Learning and Big Data Analytics for Data Science.
-          </p>
         </Reveal>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

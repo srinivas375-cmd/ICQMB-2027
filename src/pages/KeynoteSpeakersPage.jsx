@@ -70,16 +70,9 @@ export function KeynoteSpeakersPage() {
     <div className="min-h-screen bg-[#f5f7fa] py-12 sm:py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         <Reveal className="text-center">
-          <p className="text-xs font-medium text-[#6b7487] mb-2">
-            ICQMB 2027 · Plenary &amp; invited talks
-          </p>
-          <h1 className="text-3xl sm:text-4xl font-semibold text-[#111827] tracking-tight mb-3">
+          <h1 className="text-3xl sm:text-4xl font-semibold text-[#111827] tracking-tight">
             Keynote <span className="text-[#0b63b8]">Speakers</span>
           </h1>
-          <p className="text-sm sm:text-base text-[#4b5565] max-w-2xl mx-auto">
-            Renowned international and national academicians sharing breakthroughs in Quantum-Enabled
-            Machine Learning, Big Data Analytics, and Data Science.
-          </p>
         </Reveal>
 
         <SpeakerGrid
