@@ -9,20 +9,20 @@ export const CONFERENCE_INFO = {
   tagline: "Innovating for a Smarter Tomorrow",
   dates: "December 28–29, 2027",
   datesShort: "DECEMBER 28–29, 2027",
-  venueShort: "Nalanda Auditorium, VBIT, Ghatkesar, Medchal",
+  venueShort: "Vignana Bharathi Institute of Technology, Ghatkesar, Medchal",
   venueFull:
-    "Nalanda Auditorium, Vignana Bharathi Institute of Technology (Autonomous), Aushapur (V), Ghatkesar (M), Medchal-Malkajgiri, Telangana – 501301",
+    "Vignana Bharathi Institute of Technology (Autonomous), Aushapur (V), Ghatkesar (M), Medchal-Malkajgiri, Telangana – 501301",
   participationMode: "Hybrid Mode: Offline & Online",
   phone: "+91 9295806674",
   email: "icqmb2027@vbithyd.ac.in",
   websiteUrl: "https://icqmb-2027.vercel.app",
-  counselingCode: "VBIT",
-  department: "Dept. of CSE (Data Science), VBIT",
+  counselingCode: "Vignana Bharathi Institute of Technology",
+  department: "Dept. of CSE (Data Science), Vignana Bharathi Institute of Technology",
   mapEmbedUrl:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.299807443481!2d78.71923637493609!3d17.44535998345175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb76ea23dfa8d5%3A0x72d3ea7f454e19ea!2sVignana%20Bharathi%20Institute%20of%20Technology%20(VBIT)%20%7C%20Top%20Engineering%20Colleges%20In%20Telangana!5e0!3m2!1sen!2sin!4v1743510360000!5m2!1sen!2sin",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.299807443481!2d78.71923637493609!3d17.44535998345175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb76ea23dfa8d5%3A0x72d3ea7f454e19ea!2sVignana%20Bharathi%20Institute%20of%20Technology%20(Vignana Bharathi Institute of Technology)%20%7C%20Top%20Engineering%20Colleges%20In%20Telangana!5e0!3m2!1sen!2sin!4v1743510360000!5m2!1sen!2sin",
   mapLink: "https://maps.app.goo.gl/HycRYeAUyQ4kZLA36",
   announcement:
-    "1ST INTERNATIONAL CONFERENCE ON ICQMB 2027 · DECEMBER 28–29, 2027 AT NALANDA AUDITORIUM, VBIT, GHATKESAR, MEDCHAL · FULL PAPER SUBMISSION: OCTOBER 9, 2027",
+    "1ST INTERNATIONAL CONFERENCE ON ICQMB 2027 · DECEMBER 28–29, 2027 AT Vignana Bharathi Institute of Technology, GHATKESAR, MEDCHAL · FULL PAPER SUBMISSION: OCTOBER 9, 2027",
   socials: [
     { name: "Instagram", href: "https://www.instagram.com/vbithyd/" },
     { name: "LinkedIn", href: "https://www.linkedin.com/school/vignana-bharathi-institute-of-technology/" },
@@ -42,21 +42,21 @@ export const HERO_SLIDES = [
   {
     src: "/images/night.jpg",
     caption: "Vignana Bharathi Institute of Technology (Autonomous)",
-    subtitle: "Nalanda Auditorium & Academic Blocks, Ghatkesar, Medchal",
+    subtitle: "Vignana Bharathi Institute of Technology & Academic Blocks, Ghatkesar, Medchal",
   },
   {
     src: "/images/main.png",
-    caption: "VBIT Campus Panorama",
+    caption: "Vignana Bharathi Institute of Technology Campus Panorama",
     subtitle: "Accredited by NBA & NAAC with A+ Grade · Affiliated to JNTUH",
   },
   {
     src: "/images/01.JPG",
-    caption: "Main Campus Building — VBIT",
+    caption: "Main Campus Building — Vignana Bharathi Institute of Technology",
     subtitle: "Innovating for a Smarter Tomorrow",
   },
   {
     src: "/images/05.JPG",
-    caption: "Conference Hall & Nalanda Auditorium",
+    caption: "Conference Hall",
     subtitle: "ICQMB 2027 Venue · December 28–29, 2027",
   },
 ];
@@ -64,7 +64,7 @@ export const HERO_SLIDES = [
 export const HOST_INSTITUTE_SLIDES = [
   {
     title: "Campus",
-    subtitle: "Vignana Bharathi Institute of Technology (Autonomous) · Counseling Code: VBIT",
+    subtitle: "Vignana Bharathi Institute of Technology (Autonomous) · Counseling Code: Vignana Bharathi Institute of Technology",
     src: "/images/main.png",
   },
   {
@@ -89,7 +89,7 @@ export const HOST_INSTITUTE_SLIDES = [
   },
   {
     title: "Conference Hall",
-    subtitle: "Nalanda Auditorium — Flagship Venue for ICQMB 2027",
+    subtitle: "Vignana Bharathi Institute of Technology — Flagship Venue for ICQMB 2027",
     src: "/images/05.JPG",
   },
   {
@@ -101,40 +101,32 @@ export const HOST_INSTITUTE_SLIDES = [
 
 export const IMPORTANT_DATES = [
   {
-    step: "1/5",
+    step: "1/4",
     title: "Full Paper Submission",
     date: "October 9, 2027",
     status: "Deadline",
     description: "Final deadline for full paper submissions across all 6 conference tracks",
   },
   {
-    step: "2/5",
+    step: "2/4",
     title: "Notification of Acceptance",
     date: "November 9, 2027",
     status: "Milestone",
     description: "Peer-review decisions communicated to corresponding authors",
   },
   {
-    step: "3/5",
+    step: "3/4",
     title: "Registration of Accepted Papers",
     date: "November 19, 2027",
     status: "Deadline",
     description: "Registration deadline for authors of accepted manuscripts",
   },
   {
-    step: "4/5",
+    step: "4/4",
     title: "Camera-Ready Submissions",
     date: "November 29, 2027",
     status: "Deadline",
     description: "Deadline for final camera-ready formatted manuscript and copyright submission",
-  },
-  {
-    step: "5/5",
-    title: "Conference Dates",
-    date: "December 28–29, 2027",
-    status: "Main Event",
-    description: "Two-day international conference at Nalanda Auditorium, VBIT, Ghatkesar, Medchal",
-    highlight: true,
   },
 ];
 
@@ -243,8 +235,8 @@ export const COMMITTEE_GROUPS = [
     title: "Chief Patrons",
     badge: "Leadership",
     members: [
-      { name: "Dr. N. Goutham Rao", title: "Chairman, VBIT", image: "/images/Dr-N.-Goutham-Rao.jpg" },
-      { name: "Dr. G. Manohar Reddy", title: "Secretary, VBIT", image: "/images/Dr-G.-Manohar-Reddy.jpg" },
+      { name: "Dr. N. Goutham Rao", title: "Chairman, Vignana Bharathi Institute of Technology", image: "/images/Dr-N.-Goutham-Rao.jpg" },
+      { name: "Dr. G. Manohar Reddy", title: "Secretary, Vignana Bharathi Institute of Technology", image: "/images/Dr-G.-Manohar-Reddy.jpg" },
     ],
   },
   {
@@ -252,8 +244,8 @@ export const COMMITTEE_GROUPS = [
     title: "Patrons",
     badge: "Executive Leadership",
     members: [
-      { name: "Dr. P. V. S. Srinivas", title: "Principal, VBIT", image: "/images/pvs.jpg" },
-      { name: "Dr. Y. V. S. S. S. V. Prasada Rao", title: "Director, VBIT", image: "/images/prasad.jpg" },
+      { name: "Dr. P. V. S. Srinivas", title: "Principal, Vignana Bharathi Institute of Technology", image: "/images/pvs.jpg" },
+      { name: "Dr. Y. V. S. S. S. V. Prasada Rao", title: "Director, Vignana Bharathi Institute of Technology", image: "/images/prasad.jpg" },
     ],
   },
   {
@@ -261,7 +253,7 @@ export const COMMITTEE_GROUPS = [
     title: "Conference Chair",
     badge: "Program Leadership",
     members: [
-      { name: "Dr. Y. Raju", title: "HoD – C.S.E. (DS), VBIT", image: "/images/y-raju.jpg" },
+      { name: "Dr. Y. Raju", title: "HoD – C.S.E. (DS), Vignana Bharathi Institute of Technology", image: "/images/y-raju.jpg" },
     ],
   },
   {
@@ -269,18 +261,18 @@ export const COMMITTEE_GROUPS = [
     title: "Organizing Committee",
     badge: "Department of C.S.E. (Data Science)",
     members: [
-      { name: "Dr. P. Punitha", title: "Organizing Committee, VBIT" },
-      { name: "Dr. N. Arjun", title: "Organizing Committee, VBIT" },
-      { name: "Dr. R. Sasikala", title: "Organizing Committee, VBIT" },
-      { name: "Dr. A. Venkata Vamshi Krishna", title: "Organizing Committee, VBIT" },
-      { name: "Mrs. S. AdiLakshmi", title: "Organizing Committee, VBIT" },
-      { name: "Mr. V. Raju", title: "Organizing Committee, VBIT" },
-      { name: "Mr. B. Venkanna", title: "Organizing Committee, VBIT" },
-      { name: "Mr. P. Karunakar Reddy", title: "Organizing Committee, VBIT" },
-      { name: "Mrs. Nakka Haripriya", title: "Organizing Committee, VBIT" },
-      { name: "Mrs. K. Spandana", title: "Organizing Committee, VBIT" },
-      { name: "Mr. S. Vamshi Krushna", title: "Organizing Committee, VBIT" },
-      { name: "Mr. M. Praveen", title: "Organizing Committee, VBIT" },
+      { name: "Dr. P. Punitha", title: "Organizing Committee, Vignana Bharathi Institute of Technology" },
+      { name: "Dr. N. Arjun", title: "Organizing Committee, Vignana Bharathi Institute of Technology" },
+      { name: "Dr. R. Sasikala", title: "Organizing Committee, Vignana Bharathi Institute of Technology" },
+      { name: "Dr. A. Venkata Vamshi Krishna", title: "Organizing Committee, Vignana Bharathi Institute of Technology" },
+      { name: "Mrs. S. AdiLakshmi", title: "Organizing Committee, Vignana Bharathi Institute of Technology" },
+      { name: "Mr. V. Raju", title: "Organizing Committee, Vignana Bharathi Institute of Technology" },
+      { name: "Mr. B. Venkanna", title: "Organizing Committee, Vignana Bharathi Institute of Technology" },
+      { name: "Mr. P. Karunakar Reddy", title: "Organizing Committee, Vignana Bharathi Institute of Technology" },
+      { name: "Mrs. Nakka Haripriya", title: "Organizing Committee, Vignana Bharathi Institute of Technology" },
+      { name: "Mrs. K. Spandana", title: "Organizing Committee, Vignana Bharathi Institute of Technology" },
+      { name: "Mr. S. Vamshi Krushna", title: "Organizing Committee, Vignana Bharathi Institute of Technology" },
+      { name: "Mr. M. Praveen", title: "Organizing Committee, Vignana Bharathi Institute of Technology" },
     ],
   },
   {
@@ -288,20 +280,20 @@ export const COMMITTEE_GROUPS = [
     title: "Steering Committee",
     badge: "HoDs, CoE & Directors",
     members: [
-      { name: "Dr. Dara Raju", title: "HoD – C.S.E., VBIT" },
-      { name: "Dr. K. Shirisha Reddy", title: "HoD – C.S.E. (A.I. & M.L.), VBIT" },
-      { name: "Dr. Polasi Sushma", title: "HoD – C.S.E. (Cyber Security), VBIT" },
-      { name: "Dr. G. Swamy", title: "HoD – C.S.B.S., VBIT" },
-      { name: "Dr. V. Sridhar Reddy", title: "HoD – I.T., VBIT" },
-      { name: "Dr. U. Rama Krishna", title: "HoD – C.E., VBIT" },
-      { name: "Dr. K. Neelima", title: "HoD – E.E.E., VBIT" },
-      { name: "Dr. P. Kishore Kumar", title: "HoD – M.E., VBIT" },
-      { name: "Dr. U. Poorna Lakshmi", title: "HoD – E.C.E., VBIT" },
-      { name: "Dr. P. Kalyani", title: "HoD – F.M.E., VBIT" },
-      { name: "Dr. G. Padmaja", title: "HoD – M.B.A., VBIT" },
-      { name: "Dr. B. Satish Kumar", title: "C.o.E. – M.E., VBIT" },
-      { name: "Dr. Sundeep Siddula", title: "Director – R&D, VBIT" },
-      { name: "Mr. K. Naresh Kumar", title: "Director – IQAC, VBIT" },
+      { name: "Dr. Dara Raju", title: "HoD – C.S.E., Vignana Bharathi Institute of Technology" },
+      { name: "Dr. K. Shirisha Reddy", title: "HoD – C.S.E. (A.I. & M.L.), Vignana Bharathi Institute of Technology" },
+      { name: "Dr. Polasi Sushma", title: "HoD – C.S.E. (Cyber Security), Vignana Bharathi Institute of Technology" },
+      { name: "Dr. G. Swamy", title: "HoD – C.S.B.S., Vignana Bharathi Institute of Technology" },
+      { name: "Dr. V. Sridhar Reddy", title: "HoD – I.T., Vignana Bharathi Institute of Technology" },
+      { name: "Dr. U. Rama Krishna", title: "HoD – C.E., Vignana Bharathi Institute of Technology" },
+      { name: "Dr. K. Neelima", title: "HoD – E.E.E., Vignana Bharathi Institute of Technology" },
+      { name: "Dr. P. Kishore Kumar", title: "HoD – M.E., Vignana Bharathi Institute of Technology" },
+      { name: "Dr. U. Poorna Lakshmi", title: "HoD – E.C.E., Vignana Bharathi Institute of Technology" },
+      { name: "Dr. P. Kalyani", title: "HoD – F.M.E., Vignana Bharathi Institute of Technology" },
+      { name: "Dr. G. Padmaja", title: "HoD – M.B.A., Vignana Bharathi Institute of Technology" },
+      { name: "Dr. B. Satish Kumar", title: "C.o.E. – M.E., Vignana Bharathi Institute of Technology" },
+      { name: "Dr. Sundeep Siddula", title: "Director – R&D, Vignana Bharathi Institute of Technology" },
+      { name: "Mr. K. Naresh Kumar", title: "Director – IQAC, Vignana Bharathi Institute of Technology" },
     ],
   },
   {
@@ -540,7 +532,7 @@ export const GUIDELINES_CONTENT = {
       },
       {
         heading: "3. Registration & Presentation",
-        body: "At least one author of each accepted paper must register and present the work — in person at Nalanda Auditorium, VBIT or online. Papers not presented may be excluded from the proceedings.",
+        body: "At least one author of each accepted paper must register and present the work — in person at Vignana Bharathi Institute of Technology or online. Papers not presented may be excluded from the proceedings.",
       },
       {
         heading: "4. Ethics & Conflicts",

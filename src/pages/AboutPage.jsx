@@ -16,7 +16,7 @@ export function AboutPage() {
             <span className="text-[#f27921]">QMB</span> 2027
           </h1>
           <p className="text-sm sm:text-base text-[#4b5565] max-w-3xl mx-auto">
-            {CONFERENCE_INFO.fullTitle} — hosted at Nalanda Auditorium, VBIT, Ghatkesar, Medchal.
+            {CONFERENCE_INFO.fullTitle} — hosted at Vignana Bharathi Institute of Technology, Ghatkesar, Medchal.
           </p>
         </Reveal>
 
@@ -36,14 +36,14 @@ export function AboutPage() {
               <p>
                 Established in 2004,{" "}
                 <strong className="font-medium text-[#111827]">
-                  Vignana Bharathi Institute of Technology (VBIT)
+                  Vignana Bharathi Institute of Technology (Vignana Bharathi Institute of Technology)
                 </strong>{" "}
                 is a premier autonomous engineering institution located at Aushapur, Ghatkesar,
                 Hyderabad, Telangana. Accredited by{" "}
                 <strong className="font-medium text-[#111827]">NBA</strong> and{" "}
                 <strong className="font-medium text-[#111827]">NAAC with A+ Grade</strong>, approved
                 by <strong className="font-medium text-[#111827]">AICTE</strong>, and affiliated to{" "}
-                <strong className="font-medium text-[#111827]">JNTUH</strong>, VBIT is committed to{" "}
+                <strong className="font-medium text-[#111827]">JNTUH</strong>, Vignana Bharathi Institute of Technology is committed to{" "}
                 “Innovating for a Smarter Tomorrow”.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
@@ -53,7 +53,7 @@ export function AboutPage() {
                 </div>
                 <div className="flex items-center gap-2 text-xs sm:text-sm font-medium text-[#111827] bg-[#f5f7fa] border border-slate-900/10 px-3.5 py-2.5 rounded-lg">
                   <MapPin className="h-4 w-4 text-[#6b7487]" strokeWidth={1.5} />
-                  <span>Nalanda Auditorium, VBIT</span>
+                  <span>Vignana Bharathi Institute of Technology</span>
                 </div>
               </div>
             </div>
@@ -65,14 +65,14 @@ export function AboutPage() {
             <div className="bg-white rounded-2xl p-4 border border-slate-900/10 overflow-hidden">
               <img
                 src="/images/main.png"
-                alt="VBIT Campus Panorama"
+                alt="Vignana Bharathi Institute of Technology Campus Panorama"
                 className="w-full h-60 object-cover rounded-xl"
               />
             </div>
             <div className="bg-white rounded-2xl p-4 border border-slate-900/10 overflow-hidden">
               <img
                 src="/images/01.JPG"
-                alt="VBIT Main Campus Building"
+                alt="Vignana Bharathi Institute of Technology Main Campus Building"
                 className="w-full h-60 object-cover rounded-xl"
               />
             </div>

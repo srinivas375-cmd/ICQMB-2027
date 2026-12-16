@@ -171,7 +171,7 @@ export function HomePage() {
               <p>
                 Hosted at{" "}
                 <strong className="font-medium text-[#111827]">
-                  Nalanda Auditorium, Vignana Bharathi Institute of Technology (VBIT), Ghatkesar,
+                  Vignana Bharathi Institute of Technology (Vignana Bharathi Institute of Technology), Ghatkesar,
                   Medchal
                 </strong>{" "}
                 from{" "}
@@ -242,53 +242,24 @@ export function HomePage() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {IMPORTANT_DATES.map((item) => (
                 <div
                   key={item.step}
-                  className={`rounded-2xl p-6 border transition-colors duration-150 ${
-                    item.highlight
-                      ? "bg-[#0b63b8] text-white border-[#0b63b8] sm:col-span-2"
-                      : "bg-[#f5f7fa] border-slate-900/10 hover:border-[#0b63b8]/40"
-                  }`}
+                  className="rounded-2xl p-6 border transition-colors duration-150 bg-[#f5f7fa] border-slate-900/10 hover:border-[#0b63b8]/40"
                 >
-                  <div className="flex items-center justify-between mb-3">
-                    <span
-                      className={`text-xs font-medium px-2 py-0.5 rounded-md ${
-                        item.highlight
-                          ? "bg-[#f27921] text-white"
-                          : "bg-white text-[#4b5565] border border-slate-900/10"
-                      }`}
-                    >
-                      {item.status}
-                    </span>
-                    <span
-                      className={`text-xs tabular-nums ${
-                        item.highlight ? "text-white/75" : "text-[#6b7487]"
-                      }`}
-                    >
+                  <div className="flex items-center justify-end mb-3">
+                    <span className="text-xs tabular-nums text-[#6b7487]">
                       {item.step}
                     </span>
                   </div>
-                  <h3
-                    className={`text-base font-semibold mb-1 ${
-                      item.highlight ? "text-white" : "text-[#111827]"
-                    }`}
-                  >
+                  <h3 className="text-base font-semibold mb-1 text-[#111827]">
                     {item.title}
                   </h3>
-                  <p
-                    className={`text-sm font-medium mb-2 tabular-nums ${
-                      item.highlight ? "text-white" : "text-[#0b63b8]"
-                    }`}
-                  >
+                  <p className="text-sm font-medium mb-2 tabular-nums text-[#0b63b8]">
                     {item.date}
                   </p>
-                  <p
-                    className={`text-xs leading-relaxed ${
-                      item.highlight ? "text-white/80" : "text-[#6b7487]"
-                    }`}
-                  >
+                  <p className="text-xs leading-relaxed text-[#6b7487]">
                     {item.description}
                   </p>
                 </div>
@@ -375,7 +346,7 @@ export function HomePage() {
                     className="inline-flex items-center gap-2 h-10 px-4 rounded-lg bg-[#0b63b8] hover:bg-[#084c91] text-white font-medium text-xs sm:text-sm transition-colors"
                   >
                     <FileDown className="h-4 w-4" strokeWidth={1.5} />
-                    <span>About VBIT &amp; ICQMB</span>
+                    <span>About Vignana Bharathi Institute of Technology &amp; ICQMB</span>
                   </Link>
                   <Link
                     to="/committee"

@@ -84,10 +84,10 @@ export function Navbar() {
           >
             <div className="animate-marquee font-medium text-white/90 hover:text-white transition-colors">
               <span className="mr-12">
-                1st International Conference on ICQMB 2027 · December 28–29, 2027 at Nalanda Auditorium, VBIT, Ghatkesar, Medchal · Full paper submission: October 9, 2027
+                1st International Conference on ICQMB 2027 · December 28–29, 2027 at Vignana Bharathi Institute of Technology, Ghatkesar, Medchal · Full paper submission: October 9, 2027
               </span>
               <span className="mr-12">
-                1st International Conference on ICQMB 2027 · December 28–29, 2027 at Nalanda Auditorium, VBIT, Ghatkesar, Medchal · Full paper submission: October 9, 2027
+                1st International Conference on ICQMB 2027 · December 28–29, 2027 at Vignana Bharathi Institute of Technology, Ghatkesar, Medchal · Full paper submission: October 9, 2027
               </span>
             </div>
           </Link>
@@ -133,25 +133,21 @@ export function Navbar() {
               className="h-16 w-16 sm:h-20 sm:w-20 lg:h-24 lg:w-24 rounded-full object-contain border border-slate-900/10 bg-white flex-shrink-0"
             />
             <img
-              src="/images/vbit-banner.jpg"
+              src="/images/Vignana Bharathi Institute of Technology-banner.jpg"
               alt="Vignana Bharathi Institute of Technology"
               className="h-14 sm:h-20 lg:h-24 w-auto max-w-full object-contain"
             />
           </Link>
 
-          <div className="flex items-center gap-2 sm:gap-3 flex-nowrap justify-end flex-shrink-0">
+          <div className="flex items-center gap-3 sm:gap-4 flex-nowrap justify-end flex-shrink-0">
             {ACCREDITATIONS.map((badge) => (
-              <div
+              <img
                 key={badge.name}
-                className="h-12 w-12 sm:h-14 sm:w-14 lg:h-16 lg:w-16 rounded-xl bg-white border border-slate-900/10 p-1 flex items-center justify-center flex-shrink-0"
+                src={badge.src}
+                alt={badge.alt}
                 title={badge.alt}
-              >
-                <img
-                  src={badge.src}
-                  alt={badge.alt}
-                  className="max-h-full max-w-full object-contain"
-                />
-              </div>
+                className="h-10 sm:h-12 lg:h-14 w-auto object-contain flex-shrink-0"
+              />
             ))}
           </div>
         </div>
@@ -162,9 +158,6 @@ export function Navbar() {
           <div className="hidden xl:flex items-center gap-1 w-full justify-center">
             <NavItem to="/" icon={Home}>
               Home
-            </NavItem>
-            <NavItem to="/about" icon={Info}>
-              About
             </NavItem>
             <NavItem to="/keynote-speakers" icon={Mic2}>
               Keynote Speakers
@@ -196,7 +189,7 @@ export function Navbar() {
                 className="flex items-center whitespace-nowrap h-9 text-xs font-medium text-white/90 hover:text-white px-3 rounded-lg hover:bg-white/10 transition-colors duration-150 cursor-pointer"
               >
                 <Scale className="h-4 w-4 mr-2 flex-shrink-0 opacity-85" strokeWidth={1.5} />
-                Ethics &amp; Malpractices
+                Guidelines
                 <ChevronDown
                   className={`h-4 w-4 ml-1 transition-transform duration-150 ${
                     ethicsOpen ? "rotate-180" : ""
@@ -224,9 +217,6 @@ export function Navbar() {
 
             <NavItem to="/registration" icon={UserPlus}>
               Registration
-            </NavItem>
-            <NavItem to="/acknowledgment" icon={Award}>
-              Acknowledgement
             </NavItem>
             <NavItem to="/contact" icon={Phone}>
               Contact
@@ -258,7 +248,6 @@ export function Navbar() {
           <div className="xl:hidden bg-[#084c91] border-t border-white/10 px-4 py-3 space-y-1">
             {[
               { to: "/", label: "Home", icon: Home },
-              { to: "/about", label: "About", icon: Info },
               { to: "/keynote-speakers", label: "Keynote Speakers", icon: Mic2 },
               { to: "/committee", label: "Committee", icon: Users },
               { to: "/technical-tracks", label: "Tracks", icon: BookOpen },
@@ -291,7 +280,7 @@ export function Navbar() {
               >
                 <span className="flex items-center">
                   <Scale className="h-4 w-4 mr-3" strokeWidth={1.5} />
-                  Ethics &amp; Malpractices
+                  Guidelines
                 </span>
                 <ChevronDown
                   className={`h-4 w-4 transition-transform ${
@@ -323,14 +312,6 @@ export function Navbar() {
             >
               <UserPlus className="h-4 w-4 mr-3" strokeWidth={1.5} />
               Registration
-            </Link>
-            <Link
-              to="/acknowledgment"
-              onClick={() => setMobileOpen(false)}
-              className="flex items-center text-white/90 hover:text-white p-2 text-sm font-medium rounded-lg hover:bg-white/10"
-            >
-              <Award className="h-4 w-4 mr-3" strokeWidth={1.5} />
-              Acknowledgement
             </Link>
             <Link
               to="/contact"

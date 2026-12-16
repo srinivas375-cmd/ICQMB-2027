@@ -7,15 +7,9 @@ export function CommitteePage() {
     <div className="min-h-screen bg-[#f5f7fa] py-12 sm:py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Reveal className="text-center mb-12">
-          <p className="text-xs font-medium text-[#6b7487] mb-2">
-            Vignana Bharathi Institute of Technology (Autonomous)
-          </p>
-          <h1 className="text-3xl sm:text-4xl font-semibold text-[#111827] tracking-tight mb-3">
+          <h1 className="text-3xl sm:text-4xl font-semibold text-[#111827] tracking-tight">
             Organizing <span className="text-[#0b63b8]">Committees</span>
           </h1>
-          <p className="text-sm sm:text-base text-[#4b5565] max-w-2xl mx-auto">
-            Leadership, Steering, Organizing, and Global Advisory Boards guiding ICQMB 2027.
-          </p>
         </Reveal>
 
         <div className="space-y-10">
@@ -26,7 +20,6 @@ export function CommitteePage() {
                   <Users className="h-4 w-4 text-[#6b7487]" strokeWidth={1.5} />
                   <h2 className="text-xl font-semibold text-[#111827]">{group.title}</h2>
                 </div>
-                <span className="text-xs text-[#6b7487]">{group.badge}</span>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
