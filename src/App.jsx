@@ -6,6 +6,7 @@ import { HomePage } from "./pages/HomePage";
 import { KeynoteSpeakersPage } from "./pages/KeynoteSpeakersPage";
 import { CommitteePage } from "./pages/CommitteePage";
 import { TracksPage } from "./pages/TracksPage";
+import { ImportantDatesPage } from "./pages/ImportantDatesPage";
 import { GuidelinesPage } from "./pages/GuidelinesPage";
 import { RegistrationPage } from "./pages/RegistrationPage";
 import { ContactPage } from "./pages/ContactPage";
@@ -32,6 +33,7 @@ export function App() {
             <Route path="/keynote-speakers" element={<KeynoteSpeakersPage />} />
             <Route path="/committee" element={<CommitteePage />} />
             <Route path="/technical-tracks" element={<TracksPage />} />
+            <Route path="/important-dates" element={<ImportantDatesPage />} />
             <Route path="/author-guidelines" element={<GuidelinesPage variant="author" />} />
             <Route path="/editor-guidelines" element={<GuidelinesPage variant="editor" />} />
             <Route path="/reviewer-guidelines" element={<GuidelinesPage variant="reviewer" />} />

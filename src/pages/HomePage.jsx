@@ -4,13 +4,11 @@ import {
   ArrowRight,
   Calendar,
   MapPin,
-  FileDown,
 } from "lucide-react";
 import {
   CONFERENCE_INFO,
   HERO_SLIDES,
   HOST_INSTITUTE_SLIDES,
-  IMPORTANT_DATES,
   PUBLICATION_PARTNERS,
 } from "../data/conferenceData";
 import { Reveal } from "../components/Reveal";
@@ -179,28 +177,22 @@ export function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="mb-8">
-              <p className="text-xs font-medium text-[#6b7487] mb-1">
-                Proceedings &amp; indexing
-              </p>
               <h2 className="text-2xl sm:text-3xl font-semibold text-[#111827] tracking-tight">
                 Indexing &amp; Technical Partners
               </h2>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {PUBLICATION_PARTNERS.map((partner) => (
-                <div
-                  key={partner.name}
-                  className="bg-[#f5f7fa] p-6 rounded-2xl border border-slate-900/10 flex flex-col justify-between gap-4"
-                >
-                  <div>
-                    <div className="h-24 bg-white rounded-xl border border-slate-900/10 px-4 py-3 flex items-center justify-center mb-4">
-                      <img
-                        src={partner.src}
-                        alt={partner.name}
-                        className="max-h-16 w-auto max-w-full object-contain"
-                      />
-                    </div>
+                <div key={partner.name} className="flex flex-col gap-4">
+                  <div className="h-28 flex items-center justify-center px-4">
+                    <img
+                      src={partner.src}
+                      alt={partner.name}
+                      className="max-h-24 sm:max-h-28 w-auto max-w-full object-contain"
+                    />
+                  </div>
+                  <div className="bg-[#f5f7fa] p-6 rounded-2xl border border-slate-900/10 flex-1">
                     <p className="text-xs font-medium text-[#0b63b8] mb-1">{partner.role}</p>
                     <h3 className="text-base font-semibold text-[#111827] mb-2">
                       {partner.name}
@@ -216,134 +208,52 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* Important Dates */}
-      <section id="important-dates" className="py-12 sm:py-16 bg-white border-y border-slate-900/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <Reveal>
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
-              <div>
-                <p className="text-xs font-medium text-[#6b7487] mb-1">Schedule &amp; deadlines</p>
-                <h2 className="text-2xl sm:text-3xl font-semibold text-[#111827] tracking-tight">
-                  Important Dates
-                </h2>
-              </div>
-              <p className="text-xs sm:text-sm text-[#6b7487]">
-                Milestones for ICQMB 2027 authors &amp; participants
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              {IMPORTANT_DATES.map((item) => (
-                <div
-                  key={item.step}
-                  className="rounded-2xl p-6 border transition-colors duration-150 bg-[#f5f7fa] border-slate-900/10 hover:border-[#0b63b8]/40"
-                >
-                  <div className="flex items-center justify-end mb-3">
-                    <span className="text-xs tabular-nums text-[#6b7487]">
-                      {item.step}
-                    </span>
-                  </div>
-                  <h3 className="text-base font-semibold mb-1 text-[#111827]">
-                    {item.title}
-                  </h3>
-                  <p className="text-sm font-medium mb-2 tabular-nums text-[#0b63b8]">
-                    {item.date}
-                  </p>
-                  <p className="text-xs leading-relaxed text-[#6b7487]">
-                    {item.description}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </Reveal>
-        </div>
-      </section>
-
-      {/* The Host Institute */}
+      {/* Host Institute */}
       <section className="py-12 sm:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="mb-8">
-              <p className="text-xs font-medium text-[#6b7487] mb-1">
-                Vignana Bharathi Institute of Technology (Autonomous)
-              </p>
               <h2 className="text-2xl sm:text-3xl font-semibold text-[#111827] tracking-tight">
-                The Host Institute
+                Vignana Bharathi Institute of Technology
               </h2>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-              <div className="lg:col-span-7 space-y-3">
-                <div className="relative rounded-2xl overflow-hidden border border-slate-900/10 aspect-[16/10] bg-slate-900">
+            <div className="space-y-3">
+              <div className="relative rounded-2xl overflow-hidden border border-slate-900/10 aspect-[16/9] sm:aspect-[21/9] bg-slate-900">
+                {HOST_INSTITUTE_SLIDES.map((s, idx) => (
+                  <img
+                    key={s.src}
+                    src={s.src}
+                    alt={s.title}
+                    className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-500 ${
+                      idx === campusSlide ? "opacity-100" : "opacity-0"
+                    }`}
+                  />
+                ))}
+              </div>
+              <div className="flex items-center justify-between gap-4 px-1">
+                <div>
+                  <h3 className="text-sm font-semibold text-[#111827]">
+                    {HOST_INSTITUTE_SLIDES[campusSlide].title}
+                  </h3>
+                  <p className="text-xs text-[#6b7487]">
+                    {HOST_INSTITUTE_SLIDES[campusSlide].subtitle}
+                  </p>
+                </div>
+                <div className="flex gap-1.5 flex-shrink-0">
                   {HOST_INSTITUTE_SLIDES.map((s, idx) => (
-                    <img
+                    <button
                       key={s.src}
-                      src={s.src}
-                      alt={s.title}
-                      className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-500 ${
-                        idx === campusSlide ? "opacity-100" : "opacity-0"
+                      type="button"
+                      aria-label={`Go to campus slide ${idx + 1}`}
+                      onClick={() => setCampusSlide(idx)}
+                      className={`h-2 rounded-full transition-colors cursor-pointer ${
+                        idx === campusSlide
+                          ? "w-5 bg-[#0b63b8]"
+                          : "w-2 bg-slate-300 hover:bg-slate-400"
                       }`}
                     />
                   ))}
-                </div>
-                <div className="flex items-center justify-between gap-4 px-1">
-                  <div>
-                    <h3 className="text-sm font-semibold text-[#111827]">
-                      {HOST_INSTITUTE_SLIDES[campusSlide].title}
-                    </h3>
-                    <p className="text-xs text-[#6b7487]">
-                      {HOST_INSTITUTE_SLIDES[campusSlide].subtitle}
-                    </p>
-                  </div>
-                  <div className="flex gap-1.5 flex-shrink-0">
-                    {HOST_INSTITUTE_SLIDES.map((s, idx) => (
-                      <button
-                        key={s.src}
-                        type="button"
-                        aria-label={`Go to campus slide ${idx + 1}`}
-                        onClick={() => setCampusSlide(idx)}
-                        className={`h-2 rounded-full transition-colors cursor-pointer ${
-                          idx === campusSlide
-                            ? "w-5 bg-[#0b63b8]"
-                            : "w-2 bg-slate-300 hover:bg-slate-400"
-                        }`}
-                      />
-                    ))}
-                  </div>
-                </div>
-              </div>
-
-              <div className="lg:col-span-5 grid grid-cols-1 gap-4">
-                <div className="p-5 rounded-2xl bg-white border border-slate-900/10">
-                  <h3 className="text-xs font-medium text-[#6b7487] mb-1">Conference venue</h3>
-                  <p className="text-sm font-medium text-[#111827]">{CONFERENCE_INFO.venueShort}</p>
-                </div>
-                <div className="p-5 rounded-2xl bg-white border border-slate-900/10">
-                  <h3 className="text-xs font-medium text-[#6b7487] mb-1">Dates</h3>
-                  <p className="text-sm font-medium text-[#111827] tabular-nums">
-                    {CONFERENCE_INFO.dates}
-                  </p>
-                </div>
-                <div className="p-5 rounded-2xl bg-white border border-slate-900/10">
-                  <h3 className="text-xs font-medium text-[#6b7487] mb-1">Scope</h3>
-                  <p className="text-sm font-medium text-[#111827]">
-                    Quantum-Enabled Machine Learning, Big Data Analytics &amp; Data Science
-                  </p>
-                </div>
-                <div className="flex flex-wrap gap-3 pt-1">
-                  <Link
-                    to="/about"
-                    className="inline-flex items-center gap-2 h-10 px-4 rounded-lg bg-[#0b63b8] hover:bg-[#084c91] text-white font-medium text-xs sm:text-sm transition-colors"
-                  >
-                    <FileDown className="h-4 w-4" strokeWidth={1.5} />
-                    <span>About Vignana Bharathi Institute of Technology &amp; ICQMB</span>
-                  </Link>
-                  <Link
-                    to="/committee"
-                    className="inline-flex items-center gap-2 h-10 px-4 rounded-lg bg-white border border-slate-900/10 text-[#111827] hover:bg-[#eceff4] font-medium text-xs sm:text-sm transition-colors"
-                  >
-                    <span>View Committees</span>
-                  </Link>
                 </div>
               </div>
             </div>

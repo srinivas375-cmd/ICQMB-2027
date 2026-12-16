@@ -130,14 +130,9 @@ export function Navbar() {
             <NavItem to="/technical-tracks" icon={BookOpen}>
               Tracks
             </NavItem>
-            <a
-              href="/#important-dates"
-              onClick={handleDatesClick}
-              className="flex items-center whitespace-nowrap h-9 text-xs font-medium text-white/90 hover:text-white px-3 rounded-lg hover:bg-white/10 transition-colors duration-150"
-            >
-              <Calendar className="h-4 w-4 mr-2 flex-shrink-0 opacity-85" strokeWidth={1.5} />
+            <NavItem to="/important-dates" icon={Calendar}>
               Important Dates
-            </a>
+            </NavItem>
 
             <div
               className="relative"
@@ -225,14 +220,14 @@ export function Navbar() {
               </Link>
             ))}
 
-            <a
-              href="/#important-dates"
-              onClick={handleDatesClick}
+            <Link
+              to="/important-dates"
+              onClick={() => setMobileOpen(false)}
               className="flex items-center text-white/90 hover:text-white p-2 text-sm font-medium rounded-lg hover:bg-white/10"
             >
               <Calendar className="h-4 w-4 mr-3" strokeWidth={1.5} />
               Important Dates
-            </a>
+            </Link>
 
             <div>
               <button
