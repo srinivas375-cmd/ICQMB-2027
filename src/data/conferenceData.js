@@ -40,6 +40,11 @@ export const ACCREDITATIONS = [
 
 export const HERO_SLIDES = [
   {
+    src: "/images/icqmb-poster.jpg",
+    caption: "ICQMB 2027 — International Conference",
+    subtitle: "Quantum-Enabled Machine Learning and Big Data Analytics for Data Science · December 28, 2027",
+  },
+  {
     src: "/images/night.jpg",
     caption: "Vignana Bharathi Institute of Technology (Autonomous)",
     subtitle: "Vignana Bharathi Institute of Technology & Academic Blocks, Ghatkesar, Medchal",
@@ -62,6 +67,11 @@ export const HERO_SLIDES = [
 ];
 
 export const HOST_INSTITUTE_SLIDES = [
+  {
+    title: "VBIT Campus at Night",
+    subtitle: "Vignana Bharathi Institute of Technology & Academic Blocks, Ghatkesar, Medchal",
+    src: "/images/night.jpg",
+  },
   {
     title: "Campus",
     subtitle: "Vignana Bharathi Institute of Technology (Autonomous) · Counseling Code: VBIT",

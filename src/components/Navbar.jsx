@@ -33,7 +33,7 @@ function NavItem({ to, icon: Icon, children, onClick }) {
     <Link
       to={to}
       onClick={onClick}
-      className={`flex items-center whitespace-nowrap h-9 text-xs font-medium px-3 rounded-lg transition-colors duration-150 ${
+      className={`flex items-center whitespace-nowrap h-10 text-sm font-medium px-3.5 rounded-lg transition-colors duration-150 ${
         active
           ? "bg-white text-[#0b63b8]"
           : "text-white/90 hover:text-white hover:bg-white/10"
@@ -116,8 +116,8 @@ export function Navbar() {
       </div>
 
       <nav className="sticky top-0 z-50 bg-[#0b63b8] border-b border-slate-900/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-12 flex items-center justify-between">
-          <div className="hidden xl:flex items-center gap-1 w-full justify-center">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-14 sm:h-16 flex items-center justify-between">
+          <div className="hidden xl:flex items-center justify-between w-full">
             <NavItem to="/" icon={Home}>
               Home
             </NavItem>
@@ -143,7 +143,7 @@ export function Navbar() {
                 type="button"
                 onClick={() => setEthicsOpen((v) => !v)}
                 aria-expanded={ethicsOpen}
-                className="flex items-center whitespace-nowrap h-9 text-xs font-medium text-white/90 hover:text-white px-3 rounded-lg hover:bg-white/10 transition-colors duration-150 cursor-pointer"
+                className="flex items-center whitespace-nowrap h-10 text-sm font-medium text-white/90 hover:text-white px-3.5 rounded-lg hover:bg-white/10 transition-colors duration-150 cursor-pointer"
               >
                 <Scale className="h-4 w-4 mr-2 flex-shrink-0 opacity-85" strokeWidth={1.5} />
                 Guidelines
@@ -182,7 +182,7 @@ export function Navbar() {
 
           <div className="xl:hidden flex items-center justify-between w-full">
             <Link to="/" className="flex items-center gap-2">
-              <span className="text-white font-semibold text-sm">{CONFERENCE_INFO.shortName}</span>
+              <span className="text-white font-semibold text-base sm:text-lg tracking-tight">{CONFERENCE_INFO.shortName}</span>
             </Link>
             <button
               type="button"
@@ -192,9 +192,9 @@ export function Navbar() {
               className="text-white p-2 rounded-lg hover:bg-white/10 transition-colors cursor-pointer"
             >
               {mobileOpen ? (
-                <X className="h-4 w-4" strokeWidth={1.5} />
+                <X className="h-5 w-5" strokeWidth={1.75} />
               ) : (
-                <Menu className="h-4 w-4" strokeWidth={1.5} />
+                <Menu className="h-5 w-5" strokeWidth={1.75} />
               )}
             </button>
           </div>

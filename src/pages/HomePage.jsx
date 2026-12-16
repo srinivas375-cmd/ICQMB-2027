@@ -28,33 +28,37 @@ export function HomePage() {
   return (
     <div className="bg-[#f5f7fa]">
       {/* Hero Section */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-white border-b border-slate-900/10">
+      <section className="py-5 sm:py-6 lg:py-8 bg-white border-b border-slate-900/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            <div className="lg:col-span-6 space-y-6">
-              <div className="flex items-center gap-4">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+            <div className="lg:col-span-6 space-y-5">
+              <div className="flex items-center gap-4 sm:gap-5">
                 <img
                   src="/images/icqmb-logo.jpg"
                   alt="ICQMB 2027 Crest"
-                  className="h-24 w-24 rounded-full bg-white border border-slate-900/10 object-cover flex-shrink-0"
+                  className="h-28 w-28 sm:h-32 sm:w-32 lg:h-36 lg:w-36 rounded-full bg-white border border-slate-900/10 object-cover flex-shrink-0"
                 />
                 <div>
-                  <h1 className="text-4xl sm:text-5xl font-semibold tracking-tight leading-none text-[#111827]">
+                  <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-semibold tracking-tight leading-none text-[#111827]">
                     <span className="text-[#0b63b8]">{CONFERENCE_INFO.prefix}</span>
                     <span className="text-[#f27921]">{CONFERENCE_INFO.accent}</span>{" "}
                     <span>{CONFERENCE_INFO.year}</span>
                   </h1>
-                  <p className="text-sm text-[#6b7487] mt-1">{CONFERENCE_INFO.tagline}</p>
+                  <p className="text-base sm:text-lg lg:text-xl text-[#6b7487] mt-2">{CONFERENCE_INFO.tagline}</p>
                 </div>
               </div>
 
-              <h2 className="text-lg sm:text-xl font-medium text-[#111827] leading-snug">
-                {CONFERENCE_INFO.fullTitle}
+              <h2 className="text-xl sm:text-2xl lg:text-[28px] xl:text-[30px] font-medium text-[#111827] leading-snug">
+                <span className="text-[#0b63b8] font-semibold">I</span>nternational{" "}
+                <span className="text-[#0b63b8] font-semibold">C</span>onference on{" "}
+                <span className="text-[#f27921] font-semibold">Q</span>uantum-Enabled{" "}
+                <span className="text-[#f27921] font-semibold">M</span>achine Learning and{" "}
+                <span className="text-[#f27921] font-semibold">B</span>ig Data Analytics for Data Science
               </h2>
             </div>
 
             <div className="lg:col-span-6 space-y-3">
-              <div className="relative rounded-2xl overflow-hidden border border-slate-900/10 shadow-[0_8px_24px_rgba(0,0,0,0.06)] bg-slate-900 aspect-[16/10]">
+              <div className="relative rounded-2xl overflow-hidden border border-slate-900/10 shadow-[0_8px_24px_rgba(0,0,0,0.06)] bg-slate-900 aspect-[16/9]">
                 {HERO_SLIDES.map((slide, idx) => (
                   <img
                     key={slide.src}
