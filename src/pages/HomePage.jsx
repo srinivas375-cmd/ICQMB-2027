@@ -40,8 +40,8 @@ export function HomePage() {
                 />
                 <div>
                   <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-semibold tracking-tight leading-none text-[#111827]">
-                    <span className="text-[#0b63b8]">{CONFERENCE_INFO.prefix}</span>
-                    <span className="text-[#f27921]">{CONFERENCE_INFO.accent}</span>{" "}
+                    <span className="text-[#0b63b8] font-bold">{CONFERENCE_INFO.prefix}</span>
+                    <span className="text-[#f27921] font-bold">{CONFERENCE_INFO.accent}</span>{" "}
                     <span>{CONFERENCE_INFO.year}</span>
                   </h1>
                   <p className="text-base sm:text-lg lg:text-xl text-[#6b7487] mt-2">{CONFERENCE_INFO.tagline}</p>
@@ -49,14 +49,14 @@ export function HomePage() {
               </div>
 
               <h2 className="text-xl sm:text-2xl lg:text-[28px] xl:text-[30px] font-medium text-[#111827] leading-snug text-center">
-                <span className="text-[#0b63b8] font-semibold">I</span>nternational{" "}
-                <span className="text-[#0b63b8] font-semibold">C</span>onference
+                <span className="text-[#0b63b8] font-bold text-2xl sm:text-3xl lg:text-[34px] xl:text-[36px]">I</span>nternational{" "}
+                <span className="text-[#0b63b8] font-bold text-2xl sm:text-3xl lg:text-[34px] xl:text-[36px]">C</span>onference
                 <br />
                 on
                 <br />
-                <span className="text-[#f27921] font-semibold">Q</span>uantum-Enabled{" "}
-                <span className="text-[#f27921] font-semibold">M</span>achine Learning and{" "}
-                <span className="text-[#f27921] font-semibold">B</span>ig Data Analytics for Data Science
+                <span className="text-[#f27921] font-bold text-2xl sm:text-3xl lg:text-[34px] xl:text-[36px]">Q</span>uantum-Enabled{" "}
+                <span className="text-[#f27921] font-bold text-2xl sm:text-3xl lg:text-[34px] xl:text-[36px]">M</span>achine Learning and{" "}
+                <span className="text-[#f27921] font-bold text-2xl sm:text-3xl lg:text-[34px] xl:text-[36px]">B</span>ig Data Analytics for Data Science
               </h2>
             </div>
 
@@ -154,11 +154,11 @@ export function HomePage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {PUBLICATION_PARTNERS.map((partner) => (
                 <div key={partner.name} className="flex flex-col gap-4">
-                  <div className="h-28 flex items-center justify-center px-4">
+                  <div className="h-36 sm:h-40 flex items-center justify-center px-4">
                     <img
                       src={partner.src}
                       alt={partner.name}
-                      className="max-h-24 sm:max-h-28 w-auto max-w-full object-contain"
+                      className="max-h-32 sm:max-h-36 w-auto max-w-full object-contain"
                     />
                   </div>
                   <div className="bg-[#f5f7fa] p-6 rounded-2xl border border-slate-900/10 flex-1">
