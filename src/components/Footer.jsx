@@ -115,21 +115,17 @@ export function Footer() {
             <p className="text-xs text-white/75 mb-4 leading-relaxed">
               Proceedings published in association with Atlantis Press (Part of Springer Nature).
             </p>
-            <div className="grid grid-cols-2 gap-2.5 mb-5">
-              <div className="bg-white rounded-xl p-2 h-14 flex items-center justify-center">
-                <img
-                  src="/images/partner-atlantis.png"
-                  alt="Atlantis Press - Part of Springer Nature"
-                  className="max-h-10 w-full object-contain"
-                />
-              </div>
-              <div className="bg-white rounded-xl p-2 h-14 flex items-center justify-center">
-                <img
-                  src="/images/partner-springer.png"
-                  alt="Springer"
-                  className="max-h-9 w-full object-contain"
-                />
-              </div>
+            <div className="flex items-center gap-5 mb-5">
+              <img
+                src="/images/partner-atlantis.png"
+                alt="Atlantis Press - Part of Springer Nature"
+                className="h-12 w-auto object-contain"
+              />
+              <img
+                src="/images/partner-springer.png"
+                alt="Springer"
+                className="h-10 w-auto object-contain"
+              />
             </div>
             <div className="flex flex-wrap gap-2 text-xs text-white/80 font-medium">
               <Link to="/technical-tracks" className="hover:text-white transition-colors">

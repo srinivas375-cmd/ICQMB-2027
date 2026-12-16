@@ -1,10 +1,4 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
-import {
-  ArrowRight,
-  Calendar,
-  MapPin,
-} from "lucide-react";
 import {
   CONFERENCE_INFO,
   HERO_SLIDES,
@@ -38,10 +32,6 @@ export function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-6 space-y-6">
-              <p className="text-xs font-medium text-[#6b7487]">
-                {CONFERENCE_INFO.edition} · {CONFERENCE_INFO.participationMode}
-              </p>
-
               <div className="flex items-center gap-4">
                 <img
                   src="/images/icqmb-logo.svg"
@@ -61,33 +51,6 @@ export function HomePage() {
               <h2 className="text-xl sm:text-2xl font-medium text-[#111827] leading-snug">
                 {CONFERENCE_INFO.fullTitle}
               </h2>
-
-              <div className="bg-[#f5f7fa] rounded-xl border border-slate-900/10 p-4 space-y-2">
-                <div className="flex items-center gap-2 text-base font-semibold text-[#111827] tabular-nums">
-                  <Calendar className="h-4 w-4 text-[#f27921] flex-shrink-0" strokeWidth={1.5} />
-                  <span>{CONFERENCE_INFO.dates}</span>
-                </div>
-                <div className="flex items-center gap-2 text-sm text-[#4b5565]">
-                  <MapPin className="h-4 w-4 text-[#6b7487] flex-shrink-0" strokeWidth={1.5} />
-                  <span>{CONFERENCE_INFO.venueShort}</span>
-                </div>
-              </div>
-
-              <div className="flex flex-wrap items-center gap-3">
-                <Link
-                  to="/registration"
-                  className="inline-flex items-center gap-2 h-11 px-5 rounded-lg bg-[#0b63b8] hover:bg-[#084c91] text-white font-medium text-sm transition-colors duration-150"
-                >
-                  <span>Register Now</span>
-                  <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
-                </Link>
-                <Link
-                  to="/technical-tracks"
-                  className="inline-flex items-center gap-2 h-11 px-5 rounded-lg bg-[#eceff4] hover:bg-slate-200/80 text-[#111827] font-medium text-sm border border-slate-900/10 transition-colors duration-150"
-                >
-                  <span>Explore 6 Tracks</span>
-                </Link>
-              </div>
             </div>
 
             <div className="lg:col-span-6 space-y-3">
