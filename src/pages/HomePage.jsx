@@ -4,12 +4,6 @@ import {
   ArrowRight,
   Calendar,
   MapPin,
-  Cpu,
-  Database,
-  ShieldCheck,
-  Radio,
-  Atom,
-  BrainCircuit,
   FileDown,
 } from "lucide-react";
 import {
@@ -18,16 +12,12 @@ import {
   HOST_INSTITUTE_SLIDES,
   IMPORTANT_DATES,
   PUBLICATION_PARTNERS,
-  TECHNICAL_TRACKS,
 } from "../data/conferenceData";
 import { Reveal } from "../components/Reveal";
-
-const TRACK_ICONS = [Atom, Database, BrainCircuit, ShieldCheck, Radio, Cpu];
 
 export function HomePage() {
   const [heroSlide, setHeroSlide] = useState(0);
   const [campusSlide, setCampusSlide] = useState(0);
-  const [activeTab, setActiveTab] = useState("tracks");
 
   useEffect(() => {
     const id = setInterval(() => {
@@ -358,95 +348,6 @@ export function HomePage() {
               </div>
             </div>
           </Reveal>
-        </div>
-      </section>
-
-      {/* Interactive Technical Tracks & Important Dates Switcher */}
-      <section className="py-12 sm:py-16 bg-white border-t border-slate-900/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-center mb-8">
-            <div className="inline-flex bg-[#f5f7fa] p-1 rounded-xl border border-slate-900/10">
-              {["tracks", "dates"].map((tab) => (
-                <button
-                  key={tab}
-                  type="button"
-                  onClick={() => setActiveTab(tab)}
-                  className={`px-5 py-2 rounded-lg text-xs sm:text-sm font-medium transition-colors cursor-pointer ${
-                    activeTab === tab
-                      ? "bg-[#0b63b8] text-white"
-                      : "text-[#4b5565] hover:text-[#111827]"
-                  }`}
-                >
-                  {tab === "tracks" ? "Technical Tracks" : "Important Dates"}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          {activeTab === "tracks" ? (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-              {TECHNICAL_TRACKS.map((track, idx) => {
-                const Icon = TRACK_ICONS[idx % TRACK_ICONS.length];
-                return (
-                  <div
-                    key={track.id}
-                    className="bg-[#f5f7fa] p-6 rounded-2xl border border-slate-900/10 hover:border-[#0b63b8]/40 transition-colors duration-150 flex flex-col justify-between"
-                  >
-                    <div>
-                      <div className="flex items-center gap-2.5 mb-3">
-                        <Icon className="h-4 w-4 text-[#6b7487]" strokeWidth={1.5} />
-                        <span className="text-xs font-medium text-[#6b7487]">{track.code}</span>
-                      </div>
-                      <h3 className="text-base font-semibold text-[#111827] mb-2 leading-snug">
-                        {track.title}
-                      </h3>
-                      <p className="text-xs sm:text-sm text-[#4b5565] leading-relaxed mb-4">
-                        {track.summary}
-                      </p>
-                    </div>
-                    <Link
-                      to="/technical-tracks"
-                      className="inline-flex items-center gap-1.5 text-xs font-medium text-[#0b63b8] hover:underline"
-                    >
-                      <span>View Topics</span>
-                      <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
-                    </Link>
-                  </div>
-                );
-              })}
-            </div>
-          ) : (
-            <div className="bg-white rounded-2xl border border-slate-900/10 overflow-hidden max-w-4xl mx-auto">
-              <table className="w-full text-left text-xs sm:text-sm">
-                <thead className="bg-[#f5f7fa] text-[#4b5565] border-b border-slate-900/10">
-                  <tr>
-                    <th className="py-3 px-5 font-medium">Milestone</th>
-                    <th className="py-3 px-5 font-medium">Schedule</th>
-                    <th className="py-3 px-5 font-medium">Status</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-900/10">
-                  {IMPORTANT_DATES.map((d) => (
-                    <tr key={d.step} className="hover:bg-[#f5f7fa]">
-                      <td className="py-3 px-5 font-medium text-[#111827]">{d.title}</td>
-                      <td className="py-3 px-5 font-medium text-[#0b63b8] tabular-nums">{d.date}</td>
-                      <td className="py-3 px-5">
-                        <span
-                          className={`px-2 py-0.5 rounded-md text-xs font-medium ${
-                            d.highlight
-                              ? "bg-[#f27921] text-white"
-                              : "bg-[#eceff4] text-[#4b5565]"
-                          }`}
-                        >
-                          {d.status}
-                        </span>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          )}
         </div>
       </section>
     </div>

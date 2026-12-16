@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, User } from "lucide-react";
+import { Mail, Phone } from "lucide-react";
 import { CONFERENCE_INFO } from "../data/conferenceData";
 import { Reveal } from "../components/Reveal";
 
@@ -14,50 +14,39 @@ export function ContactPage() {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           <Reveal className="lg:col-span-5">
-            <div className="bg-white rounded-2xl p-6 border border-slate-900/10 space-y-4 h-full">
-              <h2 className="text-lg font-semibold text-[#111827]">Conference Helpdesk</h2>
-
-              <div className="flex items-center gap-3 p-3.5 rounded-xl bg-[#f5f7fa] border border-slate-900/10">
-                <User className="h-4 w-4 text-[#6b7487] flex-shrink-0" strokeWidth={1.5} />
+            <div className="bg-white rounded-2xl p-6 sm:p-7 border border-slate-900/10 flex flex-col justify-between gap-6 h-full">
+              <div className="flex items-center gap-4">
+                <img
+                  src="/images/y-raju.jpg"
+                  alt="Dr. Y. Raju"
+                  className="h-24 w-24 rounded-2xl object-cover object-top border border-slate-900/10 flex-shrink-0"
+                />
                 <div>
-                  <p className="text-xs text-[#6b7487]">Point of Contact</p>
-                  <p className="text-sm font-semibold text-[#111827]">Dr. Y. Raju</p>
-                  <p className="text-xs text-[#4b5565]">
+                  <h2 className="text-lg sm:text-xl font-semibold text-[#111827]">
+                    Dr. Y. Raju
+                  </h2>
+                  <p className="text-xs sm:text-sm text-[#4b5565] mt-0.5 leading-snug">
                     HoD – C.S.E. (DS), Vignana Bharathi Institute of Technology
                   </p>
                 </div>
               </div>
 
-              <a
-                href={`mailto:${CONFERENCE_INFO.email}`}
-                className="flex items-center gap-3 p-3.5 rounded-xl bg-[#f5f7fa] hover:bg-[#eceff4] transition-colors"
-              >
-                <Mail className="h-4 w-4 text-[#6b7487] flex-shrink-0" strokeWidth={1.5} />
-                <div>
-                  <p className="text-xs text-[#6b7487]">Email</p>
-                  <p className="text-sm font-medium text-[#0b63b8]">{CONFERENCE_INFO.email}</p>
-                </div>
-              </a>
+              <div className="space-y-3 pt-4 border-t border-slate-900/10">
+                <a
+                  href={`mailto:${CONFERENCE_INFO.email}`}
+                  className="flex items-center gap-3 text-sm font-medium text-[#0b63b8] hover:underline"
+                >
+                  <Mail className="h-4 w-4 text-[#6b7487] flex-shrink-0" strokeWidth={1.5} />
+                  <span>{CONFERENCE_INFO.email}</span>
+                </a>
 
-              <a
-                href={`tel:${CONFERENCE_INFO.phone.replace(/\s+/g, "")}`}
-                className="flex items-center gap-3 p-3.5 rounded-xl bg-[#f5f7fa] hover:bg-[#eceff4] transition-colors tabular-nums"
-              >
-                <Phone className="h-4 w-4 text-[#6b7487] flex-shrink-0" strokeWidth={1.5} />
-                <div>
-                  <p className="text-xs text-[#6b7487]">Phone</p>
-                  <p className="text-sm font-medium text-[#0b63b8]">{CONFERENCE_INFO.phone}</p>
-                </div>
-              </a>
-
-              <div className="flex items-start gap-3 p-3.5 rounded-xl bg-[#f5f7fa] border border-slate-900/10">
-                <MapPin className="h-4 w-4 text-[#6b7487] flex-shrink-0 mt-0.5" strokeWidth={1.5} />
-                <div>
-                  <p className="text-xs text-[#6b7487]">Venue</p>
-                  <p className="text-xs sm:text-sm font-medium text-[#111827]">
-                    {CONFERENCE_INFO.venueFull}
-                  </p>
-                </div>
+                <a
+                  href={`tel:${CONFERENCE_INFO.phone.replace(/\s+/g, "")}`}
+                  className="flex items-center gap-3 text-sm font-medium text-[#0b63b8] hover:underline tabular-nums"
+                >
+                  <Phone className="h-4 w-4 text-[#6b7487] flex-shrink-0" strokeWidth={1.5} />
+                  <span>{CONFERENCE_INFO.phone}</span>
+                </a>
               </div>
             </div>
           </Reveal>

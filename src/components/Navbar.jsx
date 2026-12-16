@@ -68,18 +68,10 @@ export function Navbar() {
   return (
     <header className="w-full z-50 bg-white">
       <div className="bg-[#084c91] text-white text-xs py-2 px-4 sm:px-6 border-b border-white/10">
-        <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
-          <a
-            href={`tel:${CONFERENCE_INFO.phone.replace(/\s+/g, "")}`}
-            className="flex items-center gap-2 font-medium whitespace-nowrap text-white/90 hover:text-white transition-colors tabular-nums"
-          >
-            <Phone className="h-4 w-4 text-white/75" strokeWidth={1.5} />
-            <span className="hidden sm:inline">{CONFERENCE_INFO.phone}</span>
-          </a>
-
+        <div className="w-full overflow-hidden">
           <Link
             to="/registration"
-            className="flex-1 overflow-hidden mx-2 sm:mx-6"
+            className="block w-full overflow-hidden"
             title="Go to Registration"
           >
             <div className="animate-marquee font-medium text-white/90 hover:text-white transition-colors">
@@ -91,36 +83,6 @@ export function Navbar() {
               </span>
             </div>
           </Link>
-
-          <div className="flex items-center gap-3 flex-shrink-0">
-            <a
-              href={CONFERENCE_INFO.socials[0].href}
-              target="_blank"
-              rel="noreferrer"
-              aria-label="Instagram"
-              className="text-white/80 hover:text-white transition-colors"
-            >
-              <Instagram className="h-4 w-4" strokeWidth={1.5} />
-            </a>
-            <a
-              href={CONFERENCE_INFO.socials[1].href}
-              target="_blank"
-              rel="noreferrer"
-              aria-label="LinkedIn"
-              className="text-white/80 hover:text-white transition-colors"
-            >
-              <Linkedin className="h-4 w-4" strokeWidth={1.5} />
-            </a>
-            <a
-              href={CONFERENCE_INFO.socials[2].href}
-              target="_blank"
-              rel="noreferrer"
-              aria-label="X"
-              className="text-white/80 hover:text-white transition-colors text-xs font-medium"
-            >
-              𝕏
-            </a>
-          </div>
         </div>
       </div>
 
