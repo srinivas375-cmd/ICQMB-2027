@@ -15,6 +15,7 @@ export const CONFERENCE_INFO = {
   participationMode: "Hybrid Mode: Offline & Online",
   phone: "+91 9295806674",
   email: "icqmb2027@vbithyd.ac.in",
+  websiteUrl: "https://icqmb-2027.vercel.app",
   counselingCode: "VBIT",
   department: "Dept. of CSE (Data Science), VBIT",
   mapEmbedUrl:
