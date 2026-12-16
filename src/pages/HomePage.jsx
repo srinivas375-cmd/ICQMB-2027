@@ -97,7 +97,7 @@ export function HomePage() {
                   to="/technical-tracks"
                   className="inline-flex items-center gap-2 h-11 px-5 rounded-lg bg-[#eceff4] hover:bg-slate-200/80 text-[#111827] font-medium text-sm border border-slate-900/10 transition-colors duration-150"
                 >
-                  <span>Explore 4 Tracks</span>
+                  <span>Explore 6 Tracks</span>
                 </Link>
               </div>
             </div>

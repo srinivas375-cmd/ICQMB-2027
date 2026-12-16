@@ -1,8 +1,8 @@
-import { Atom, Database, BrainCircuit, ShieldCheck, Radio, Cpu, CheckCircle2 } from "lucide-react";
+import { Atom, Database, BrainCircuit, ShieldCheck, Briefcase, Cpu, CheckCircle2 } from "lucide-react";
 import { TECHNICAL_TRACKS } from "../data/conferenceData";
 import { Reveal } from "../components/Reveal";
 
-const ICONS = [Atom, Database, BrainCircuit, ShieldCheck, Radio, Cpu];
+const ICONS = [Atom, Database, BrainCircuit, ShieldCheck, Briefcase, Cpu];
 
 export function TracksPage() {
   return (
@@ -16,7 +16,7 @@ export function TracksPage() {
             Technical <span className="text-[#0b63b8]">Tracks</span>
           </h1>
           <p className="text-sm sm:text-base text-[#4b5565] max-w-3xl mx-auto">
-            ICQMB 2027 invites original research papers across four focused tracks in Quantum-Enabled
+            ICQMB 2027 invites original research papers across six focused tracks in Quantum-Enabled
             Machine Learning and Big Data Analytics for Data Science.
           </p>
         </Reveal>
