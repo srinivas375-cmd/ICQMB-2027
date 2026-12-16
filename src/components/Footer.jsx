@@ -113,16 +113,9 @@ export function Footer() {
               Indexing &amp; Technical Partners
             </h3>
             <p className="text-xs text-white/75 mb-4 leading-relaxed">
-              Proceedings considered for Atlantis Press (Springer Nature) &amp; Web of Science indexing.
+              Proceedings published in association with Atlantis Press (Part of Springer Nature).
             </p>
-            <div className="grid grid-cols-3 gap-2.5 mb-5">
-              <div className="bg-white rounded-xl p-2 h-14 flex items-center justify-center">
-                <img
-                  src="/images/partner-wos-hq.jpg"
-                  alt="Clarivate Web of Science"
-                  className="max-h-10 w-full object-contain"
-                />
-              </div>
+            <div className="grid grid-cols-2 gap-2.5 mb-5">
               <div className="bg-white rounded-xl p-2 h-14 flex items-center justify-center">
                 <img
                   src="/images/partner-atlantis.png"

@@ -325,19 +325,13 @@ export const COMMITTEE_GROUPS = [
       {
         name: "Akshay Kumar Kothuri",
         title: "Program Manager & Manager – Academic Relations, SmartBridge, Hyderabad",
+        image: "/images/speaker-akshay-kothuri.jpg",
       },
     ],
   },
 ];
 
 export const PUBLICATION_PARTNERS = [
-  {
-    name: "Clarivate Web of Science",
-    src: "/images/partner-wos-hq.jpg",
-    role: "Indexing Partner",
-    detail:
-      "Published proceedings are submitted for consideration for indexing in the Web of Science, subject to applicable evaluation criteria and indexing policies.",
-  },
   {
     name: "Atlantis Press (Part of Springer Nature)",
     src: "/images/partner-atlantis.png",
@@ -450,6 +444,7 @@ export const KEYNOTE_SPEAKERS = {
     {
       name: "Akshay Kumar Kothuri",
       initials: "AK",
+      image: "/images/speaker-akshay-kothuri.jpg",
       affiliation:
         "Program Manager & Manager – Academic Relations, SmartBridge Educational Services Pvt. Ltd., Hyderabad",
       tag: "Industry Partner Speaker",

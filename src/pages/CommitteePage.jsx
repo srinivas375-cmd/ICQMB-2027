@@ -39,7 +39,11 @@ export function CommitteePage() {
                       <img
                         src={member.image}
                         alt={member.name}
-                        className="h-16 w-16 rounded-xl object-cover object-top border border-slate-900/10 flex-shrink-0"
+                        className={`${
+                          group.id === "intl-advisory" || group.id === "nat-advisory"
+                            ? "h-20 w-20"
+                            : "h-16 w-16"
+                        } rounded-xl object-cover object-top border border-slate-900/10 flex-shrink-0`}
                       />
                     )}
                     <div>

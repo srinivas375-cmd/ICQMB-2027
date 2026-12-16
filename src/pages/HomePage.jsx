@@ -197,7 +197,7 @@ export function HomePage() {
               </h2>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
               {PUBLICATION_PARTNERS.map((partner) => (
                 <div
                   key={partner.name}

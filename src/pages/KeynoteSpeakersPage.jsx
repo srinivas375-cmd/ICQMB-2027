@@ -21,15 +21,15 @@ function SpeakerGrid({ title, speakers, type }) {
             className="bg-white rounded-2xl p-6 border border-slate-900/10 flex flex-col justify-between gap-4"
           >
             <div>
-              <div className="flex items-center gap-3.5 mb-4">
+              <div className="flex items-center gap-4 mb-4">
                 {sp.image ? (
                   <img
                     src={sp.image}
                     alt={sp.name}
-                    className="h-14 w-14 rounded-xl object-cover object-top border border-slate-900/10 flex-shrink-0"
+                    className="h-20 w-20 rounded-xl object-cover object-top border border-slate-900/10 flex-shrink-0"
                   />
                 ) : (
-                  <div className="h-14 w-14 rounded-xl bg-[#f5f7fa] border border-slate-900/10 flex items-center justify-center text-sm font-semibold text-[#0b63b8] flex-shrink-0">
+                  <div className="h-20 w-20 rounded-xl bg-[#f5f7fa] border border-slate-900/10 flex items-center justify-center text-base font-semibold text-[#0b63b8] flex-shrink-0">
                     {sp.initials}
                   </div>
                 )}
