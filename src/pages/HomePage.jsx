@@ -48,9 +48,12 @@ export function HomePage() {
                 </div>
               </div>
 
-              <h2 className="text-xl sm:text-2xl lg:text-[28px] xl:text-[30px] font-medium text-[#111827] leading-snug">
+              <h2 className="text-xl sm:text-2xl lg:text-[28px] xl:text-[30px] font-medium text-[#111827] leading-snug text-center">
                 <span className="text-[#0b63b8] font-semibold">I</span>nternational{" "}
-                <span className="text-[#0b63b8] font-semibold">C</span>onference on{" "}
+                <span className="text-[#0b63b8] font-semibold">C</span>onference
+                <br />
+                on
+                <br />
                 <span className="text-[#f27921] font-semibold">Q</span>uantum-Enabled{" "}
                 <span className="text-[#f27921] font-semibold">M</span>achine Learning and{" "}
                 <span className="text-[#f27921] font-semibold">B</span>ig Data Analytics for Data Science
