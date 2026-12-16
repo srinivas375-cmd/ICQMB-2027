@@ -277,6 +277,7 @@ export const COMMITTEE_GROUPS = [
       { name: "Mr. V. Raju", title: "Organizing Committee, VBIT" },
       { name: "Mr. B. Venkanna", title: "Organizing Committee, VBIT" },
       { name: "Mr. P. Karunakar Reddy", title: "Organizing Committee, VBIT" },
+      { name: "Mrs. Nakka Haripriya", title: "Organizing Committee, VBIT" },
       { name: "Mrs. K. Spandana", title: "Organizing Committee, VBIT" },
       { name: "Mr. S. Vamshi Krushna", title: "Organizing Committee, VBIT" },
     ],
@@ -340,8 +341,8 @@ export const COMMITTEE_GROUPS = [
         image: "/images/speaker-sandeep-shukla.jpg",
       },
       {
-        name: "Dr. Sarma Venkataraman",
-        title: "Former Group Director, ISRO / ADRIN, Hyderabad · Former Director, C.R. Rao AIMSCS",
+        name: "Dr. S. Venkataraman",
+        title: "Director, C.R. Rao AIMSCS · Former Group Director, ISRO / ADRIN, Hyderabad",
         image: "/images/speaker-sarma-venkataraman.jpg",
       },
       {
@@ -373,7 +374,7 @@ export const PUBLICATION_PARTNERS = [
   },
   {
     name: "Springer",
-    src: "/images/partner-springer.svg",
+    src: "/images/partner-springer.png",
     role: "Technical & Review Platform",
     detail:
       "Manuscript submission and peer-review workflows follow Springer / Atlantis Press editorial quality and ethical standards.",
@@ -440,14 +441,14 @@ export const KEYNOTE_SPEAKERS = {
       bio: "Former Poonam & Prabhu Goel Chair Professor at IIT Kanpur and coordinator of the National Blockchain Project & C3i Hub (DST). Published 300+ peer-reviewed papers and authored 12 books.",
     },
     {
-      name: "Dr. Sarma Venkataraman",
+      name: "Dr. S. Venkataraman",
       initials: "SV",
       image: "/images/speaker-sarma-venkataraman.jpg",
       affiliation:
-        "Former Group Director (Systems Engineering Group), ISRO / ADRIN, Hyderabad · Former Director, C.R. Rao AIMSCS",
+        "Director, C.R. Rao AIMSCS · Former Group Director, ISRO / ADRIN, Hyderabad",
       tag: "National Keynote",
-      expertise: ["Artificial Intelligence", "Cybersecurity", "Cryptography", "Remote Sensing"],
-      bio: "Computer scientist and researcher with 36+ years of experience leading AI methods for satellite image processing, cryptographic security solutions, and defense electronics research.",
+      expertise: ["Cyber Security", "Image & Video Processing", "AI & ML", "Cryptography"],
+      bio: "Ph.D. in Physics (University of Hyderabad). Director at C.R. Rao AIMSCS and former Group Director at ISRO / ADRIN with 36+ years of research experience in AI & ML, satellite image processing, and cybersecurity.",
     },
     {
       name: "Dr. Satyanarayana Vollala",

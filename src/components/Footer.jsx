@@ -125,7 +125,7 @@ export function Footer() {
               </div>
               <div className="bg-white rounded-xl p-2 h-14 flex items-center justify-center">
                 <img
-                  src="/images/partner-springer.svg"
+                  src="/images/partner-springer.png"
                   alt="Springer"
                   className="max-h-9 w-full object-contain"
                 />
