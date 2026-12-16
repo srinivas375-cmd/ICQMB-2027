@@ -42,7 +42,7 @@ export const HERO_SLIDES = [
   {
     src: "/images/icqmb-poster.jpg",
     caption: "ICQMB 2027 — International Conference",
-    subtitle: "Quantum-Enabled Machine Learning and Big Data Analytics for Data Science · December 28, 2027",
+    subtitle: "Quantum-Enabled Machine Learning and Big Data Analytics for Data Science · December 28–29, 2027",
   },
   {
     src: "/images/night.jpg",
