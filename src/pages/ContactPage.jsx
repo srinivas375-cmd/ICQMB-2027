@@ -12,9 +12,9 @@ export function ContactPage() {
           </h1>
         </Reveal>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <Reveal className="lg:col-span-5">
-            <div className="bg-white rounded-2xl p-6 sm:p-7 border border-slate-900/10 flex flex-col justify-between gap-6 h-full">
+            <div className="bg-white rounded-2xl p-6 sm:p-7 border border-slate-900/10 flex flex-col gap-5">
               <div className="flex items-center gap-4">
                 <img
                   src="/images/y-raju.jpg"
@@ -31,20 +31,20 @@ export function ContactPage() {
                 </div>
               </div>
 
-              <div className="space-y-3 pt-4 border-t border-slate-900/10">
+              <div className="space-y-2.5 pt-4 border-t border-slate-900/10">
                 <a
                   href={`mailto:${CONFERENCE_INFO.email}`}
-                  className="flex items-center gap-3 text-sm font-medium text-[#0b63b8] hover:underline"
+                  className="flex items-center gap-3 p-3 rounded-xl bg-[#f5f7fa] hover:bg-[#eceff4] transition-colors text-sm font-medium text-[#0b63b8]"
                 >
-                  <Mail className="h-4 w-4 text-[#6b7487] flex-shrink-0" strokeWidth={1.5} />
+                  <Mail className="h-4 w-4 text-[#0b63b8] flex-shrink-0" strokeWidth={1.5} />
                   <span>{CONFERENCE_INFO.email}</span>
                 </a>
 
                 <a
                   href={`tel:${CONFERENCE_INFO.phone.replace(/\s+/g, "")}`}
-                  className="flex items-center gap-3 text-sm font-medium text-[#0b63b8] hover:underline tabular-nums"
+                  className="flex items-center gap-3 p-3 rounded-xl bg-[#f5f7fa] hover:bg-[#eceff4] transition-colors text-sm font-medium text-[#0b63b8] tabular-nums"
                 >
-                  <Phone className="h-4 w-4 text-[#6b7487] flex-shrink-0" strokeWidth={1.5} />
+                  <Phone className="h-4 w-4 text-[#0b63b8] flex-shrink-0" strokeWidth={1.5} />
                   <span>{CONFERENCE_INFO.phone}</span>
                 </a>
               </div>
@@ -52,12 +52,12 @@ export function ContactPage() {
           </Reveal>
 
           <Reveal className="lg:col-span-7">
-            <div className="bg-white rounded-2xl p-2 border border-slate-900/10 h-full min-h-[320px] overflow-hidden">
+            <div className="bg-white rounded-2xl p-2 border border-slate-900/10 h-72 sm:h-80 overflow-hidden">
               <iframe
                 src={CONFERENCE_INFO.mapEmbedUrl}
                 width="100%"
                 height="100%"
-                style={{ border: 0, borderRadius: "0.75rem", minHeight: "320px" }}
+                style={{ border: 0, borderRadius: "0.75rem" }}
                 allowFullScreen
                 loading="lazy"
                 title="Vignana Bharathi Institute of Technology Map"
