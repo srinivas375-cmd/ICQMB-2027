@@ -280,7 +280,7 @@ export const COMMITTEE_GROUPS = [
         title: "Chair Professor Emeritus & Director, ACSRC, University of Newcastle, Australia",
       },
       {
-        name: 'Prof. Jeyakesavan "Jey" Veerasamy',
+        name: "Prof. Jey Veerasamy",
         title: "Professor of Instruction in CS & Director, CS Outreach, University of Texas at Dallas, USA",
       },
       {
@@ -310,6 +310,10 @@ export const COMMITTEE_GROUPS = [
       {
         name: "Akshay Kumar Kothuri",
         title: "Program Manager & Manager – Academic Relations, SmartBridge, Hyderabad",
+      },
+      {
+        name: "Nagendra Kumar",
+        title: "IIIT Central University",
       },
     ],
   },
@@ -356,7 +360,7 @@ export const KEYNOTE_SPEAKERS = {
       bio: "Former Global Innovation Chair Professor in Cyber Security and Worldwide Head of Security Research at HP Labs (Bristol, UK). Leads research in trustworthy AI, intrusion detection, and cloud/network security.",
     },
     {
-      name: 'Prof. Jeyakesavan "Jey" Veerasamy',
+      name: "Prof. Jey Veerasamy",
       initials: "JV",
       affiliation:
         "Professor of Instruction in Computer Science & Director, Center for CS Education & Outreach, University of Texas at Dallas (UT Dallas), USA",
@@ -420,6 +424,14 @@ export const KEYNOTE_SPEAKERS = {
       tag: "Industry Partner Speaker",
       expertise: ["Academic Relations", "GenAI Hackathons", "AI & Embedded Systems"],
       bio: "Leads academic relations and student innovation programs including SmartBridge GenAI initiatives across universities.",
+    },
+    {
+      name: "Nagendra Kumar",
+      initials: "NK",
+      affiliation: "IIIT Central University",
+      tag: "National Keynote",
+      expertise: ["Quantum-Enabled Data Science", "Machine Learning", "Intelligent Systems"],
+      bio: "Faculty member and researcher at IIIT Central University contributing to advanced computing and data science research.",
     },
   ],
 };
