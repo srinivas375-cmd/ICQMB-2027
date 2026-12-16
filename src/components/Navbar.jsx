@@ -86,29 +86,29 @@ export function Navbar() {
         </div>
       </div>
 
-      <div className="bg-white border-b border-slate-900/10 py-3 px-4 sm:px-6">
-        <div className="max-w-[1440px] mx-auto flex flex-row items-center justify-between gap-3 sm:gap-5 flex-nowrap">
-          <Link to="/" className="flex items-center gap-3 sm:gap-4 min-w-0 justify-start">
+      <div className="bg-white border-b border-slate-900/10 py-2 px-3 sm:px-5">
+        <div className="max-w-[1440px] mx-auto flex flex-row items-center justify-between gap-2 sm:gap-4 flex-nowrap">
+          <Link to="/" className="flex items-center gap-2 sm:gap-3 min-w-0 justify-start">
             <img
               src="/images/icqmb-logo.jpg"
               alt="ICQMB 2027 Logo"
-              className="h-16 w-16 sm:h-20 sm:w-20 lg:h-24 lg:w-24 rounded-full object-cover border border-slate-900/10 bg-white flex-shrink-0"
+              className="h-16 w-16 sm:h-24 sm:w-24 lg:h-28 lg:w-28 rounded-full object-cover border border-slate-900/10 bg-white flex-shrink-0"
             />
             <img
               src="/images/vbit-banner.jpg"
               alt="Vignana Bharathi Institute of Technology"
-              className="h-14 sm:h-20 lg:h-24 w-auto object-contain flex-shrink-0"
+              className="h-14 sm:h-24 lg:h-28 w-auto object-contain flex-shrink-0"
             />
           </Link>
 
-          <div className="flex items-center gap-3 sm:gap-4 flex-nowrap justify-end flex-shrink-0">
+          <div className="flex items-center gap-2.5 sm:gap-4 lg:gap-5 flex-nowrap justify-end flex-shrink-0">
             {ACCREDITATIONS.map((badge) => (
               <img
                 key={badge.name}
                 src={badge.src}
                 alt={badge.alt}
                 title={badge.alt}
-                className="h-10 sm:h-12 lg:h-14 w-auto object-contain flex-shrink-0"
+                className="h-12 sm:h-16 lg:h-20 w-auto object-contain flex-shrink-0"
               />
             ))}
           </div>
