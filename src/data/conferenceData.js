@@ -278,14 +278,17 @@ export const COMMITTEE_GROUPS = [
       {
         name: "Prof. Vijay Varadharajan",
         title: "Chair Professor Emeritus & Director, ACSRC, University of Newcastle, Australia",
+        image: "/images/speaker-vijay-varadharajan.jpg",
       },
       {
         name: "Prof. Jey Veerasamy",
         title: "Professor of Instruction in CS & Director, CS Outreach, University of Texas at Dallas, USA",
+        image: "/images/speaker-jey-veerasamy.jpg",
       },
       {
         name: "Dr. Prasad Chetti",
         title: "Program Director & Associate Professor of IT, Dallas Baptist University, USA",
+        image: "/images/speaker-prasad-chetti.jpg",
       },
     ],
   },
@@ -294,26 +297,34 @@ export const COMMITTEE_GROUPS = [
     title: "National Advisory Board",
     badge: "Indian Academia & Industry",
     members: [
-      { name: "Dr. V. Kamakshi Prasad", title: "Senior Professor, JNTUH, Hyderabad" },
+      {
+        name: "Dr. V. Kamakshi Prasad",
+        title: "Senior Professor, JNTUH, Hyderabad",
+        image: "/images/speaker-kamakshi-prasad.jpg",
+      },
       {
         name: "Prof. Sandeep Kumar Shukla",
         title: "Professor, Cyber Security Center (IIIT Hyderabad) · Former HoD CSE, IIT Kanpur",
+        image: "/images/speaker-sandeep-shukla.jpg",
       },
       {
         name: "Dr. Sarma Venkataraman",
         title: "Former Group Director, ISRO / ADRIN, Hyderabad · Former Director, C.R. Rao AIMSCS",
+        image: "/images/speaker-sarma-venkataraman.jpg",
       },
       {
         name: "Dr. Satyanarayana Vollala",
         title: "Associate Professor, Dept. of CSE, IIIT Naya Raipur (IIIT-NR)",
+        image: "/images/speaker-satyanarayana-vollala.jpg",
+      },
+      {
+        name: "Dr. S. Nagender Kumar",
+        title: "Professor, School of Computer and Information Sciences, University of Hyderabad",
+        image: "/images/speaker-nagender-kumar.jpg",
       },
       {
         name: "Akshay Kumar Kothuri",
         title: "Program Manager & Manager – Academic Relations, SmartBridge, Hyderabad",
-      },
-      {
-        name: "Nagendra Kumar",
-        title: "IIIT Central University",
       },
     ],
   },
@@ -348,6 +359,7 @@ export const KEYNOTE_SPEAKERS = {
     {
       name: "Prof. Vijay Varadharajan",
       initials: "VV",
+      image: "/images/speaker-vijay-varadharajan.jpg",
       affiliation:
         "Chair Professor Emeritus & Director, Advanced Cyber Security Engineering Research Centre (ACSRC), University of Newcastle, Australia",
       tag: "International Keynote",
@@ -362,6 +374,7 @@ export const KEYNOTE_SPEAKERS = {
     {
       name: "Prof. Jey Veerasamy",
       initials: "JV",
+      image: "/images/speaker-jey-veerasamy.jpg",
       affiliation:
         "Professor of Instruction in Computer Science & Director, Center for CS Education & Outreach, University of Texas at Dallas (UT Dallas), USA",
       tag: "International Keynote",
@@ -371,6 +384,7 @@ export const KEYNOTE_SPEAKERS = {
     {
       name: "Dr. Prasad Chetti",
       initials: "PC",
+      image: "/images/speaker-prasad-chetti.jpg",
       affiliation:
         "Program Director & Associate Professor of Information Technology, College of Business, Dallas Baptist University (DBU), USA",
       tag: "International Keynote",
@@ -387,6 +401,7 @@ export const KEYNOTE_SPEAKERS = {
     {
       name: "Prof. Sandeep Kumar Shukla",
       initials: "SS",
+      image: "/images/speaker-sandeep-shukla.jpg",
       affiliation:
         "Professor, Cyber Security Center (IIIT Hyderabad) · Former Head of CSE, IIT Kanpur",
       tag: "National Keynote",
@@ -401,6 +416,7 @@ export const KEYNOTE_SPEAKERS = {
     {
       name: "Dr. Sarma Venkataraman",
       initials: "SV",
+      image: "/images/speaker-sarma-venkataraman.jpg",
       affiliation:
         "Former Group Director (Systems Engineering Group), ISRO / ADRIN, Hyderabad · Former Director, C.R. Rao AIMSCS",
       tag: "National Keynote",
@@ -410,11 +426,26 @@ export const KEYNOTE_SPEAKERS = {
     {
       name: "Dr. Satyanarayana Vollala",
       initials: "SV",
+      image: "/images/speaker-satyanarayana-vollala.jpg",
       affiliation:
         "Associate Professor, Dept. of CSE, Dr. SPM International Institute of Information Technology, Naya Raipur (IIIT-NR)",
       tag: "National Keynote",
       expertise: ["Computer Science & Engineering", "Network & Information Security"],
       bio: "Ph.D. from National Institute of Technology, Tiruchirappalli (NIT-T); active researcher and faculty member at IIIT Naya Raipur.",
+    },
+    {
+      name: "Dr. S. Nagender Kumar",
+      initials: "NK",
+      image: "/images/speaker-nagender-kumar.jpg",
+      affiliation:
+        "Professor, School of Computer and Information Sciences (SCIS), University of Hyderabad, Hyderabad",
+      tag: "National Keynote",
+      expertise: [
+        "Internet of Things (IoT)",
+        "Real-Time Data Mining",
+        "Ambient Assisted Living",
+      ],
+      bio: "Ph.D. from Massey University (Dean's List of Exceptional Theses, 2014). Listed in Stanford University's Top 2% Indian Researchers (2020–2026); academic and research leader across India, Ethiopia, and Oman.",
     },
     {
       name: "Akshay Kumar Kothuri",
@@ -424,14 +455,6 @@ export const KEYNOTE_SPEAKERS = {
       tag: "Industry Partner Speaker",
       expertise: ["Academic Relations", "GenAI Hackathons", "AI & Embedded Systems"],
       bio: "Leads academic relations and student innovation programs including SmartBridge GenAI initiatives across universities.",
-    },
-    {
-      name: "Nagendra Kumar",
-      initials: "NK",
-      affiliation: "IIIT Central University",
-      tag: "National Keynote",
-      expertise: ["Quantum-Enabled Data Science", "Machine Learning", "Intelligent Systems"],
-      bio: "Faculty member and researcher at IIIT Central University contributing to advanced computing and data science research.",
     },
   ],
 };
