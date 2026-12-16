@@ -48,7 +48,7 @@ export function HomePage() {
                 </div>
               </div>
 
-              <h2 className="text-xl sm:text-2xl font-medium text-[#111827] leading-snug">
+              <h2 className="text-lg sm:text-xl font-medium text-[#111827] leading-snug">
                 {CONFERENCE_INFO.fullTitle}
               </h2>
             </div>

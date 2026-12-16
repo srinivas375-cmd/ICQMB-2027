@@ -31,10 +31,10 @@ export function ContactPage() {
                 </div>
               </div>
 
-              <div className="space-y-2.5 pt-4 border-t border-slate-900/10">
+              <div className="space-y-3 pt-4 border-t border-slate-900/10">
                 <a
                   href={`mailto:${CONFERENCE_INFO.email}`}
-                  className="flex items-center gap-3 p-3 rounded-xl bg-[#f5f7fa] hover:bg-[#eceff4] transition-colors text-sm font-medium text-[#0b63b8]"
+                  className="flex items-center gap-3 text-sm font-medium text-[#0b63b8] hover:underline"
                 >
                   <Mail className="h-4 w-4 text-[#0b63b8] flex-shrink-0" strokeWidth={1.5} />
                   <span>{CONFERENCE_INFO.email}</span>
@@ -42,7 +42,7 @@ export function ContactPage() {
 
                 <a
                   href={`tel:${CONFERENCE_INFO.phone.replace(/\s+/g, "")}`}
-                  className="flex items-center gap-3 p-3 rounded-xl bg-[#f5f7fa] hover:bg-[#eceff4] transition-colors text-sm font-medium text-[#0b63b8] tabular-nums"
+                  className="flex items-center gap-3 text-sm font-medium text-[#0b63b8] hover:underline tabular-nums"
                 >
                   <Phone className="h-4 w-4 text-[#0b63b8] flex-shrink-0" strokeWidth={1.5} />
                   <span>{CONFERENCE_INFO.phone}</span>
