@@ -16,10 +16,10 @@ export const CONFERENCE_INFO = {
   phone: "+91 9295806674",
   email: "icqmb2027@vbithyd.ac.in",
   websiteUrl: "https://icqmb-2027.vercel.app",
-  counselingCode: "Vignana Bharathi Institute of Technology",
+  counselingCode: "VBIT",
   department: "Dept. of CSE (Data Science), Vignana Bharathi Institute of Technology",
   mapEmbedUrl:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.299807443481!2d78.71923637493609!3d17.44535998345175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb76ea23dfa8d5%3A0x72d3ea7f454e19ea!2sVignana%20Bharathi%20Institute%20of%20Technology%20(Vignana Bharathi Institute of Technology)%20%7C%20Top%20Engineering%20Colleges%20In%20Telangana!5e0!3m2!1sen!2sin!4v1743510360000!5m2!1sen!2sin",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.299807443481!2d78.71923637493609!3d17.44535998345175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb76ea23dfa8d5%3A0x72d3ea7f454e19ea!2sVignana%20Bharathi%20Institute%20of%20Technology%20(VBIT)%20%7C%20Top%20Engineering%20Colleges%20In%20Telangana!5e0!3m2!1sen!2sin!4v1743510360000!5m2!1sen!2sin",
   mapLink: "https://maps.app.goo.gl/HycRYeAUyQ4kZLA36",
   announcement:
     "1ST INTERNATIONAL CONFERENCE ON ICQMB 2027 · DECEMBER 28–29, 2027 AT Vignana Bharathi Institute of Technology, GHATKESAR, MEDCHAL · FULL PAPER SUBMISSION: OCTOBER 9, 2027",
@@ -64,7 +64,7 @@ export const HERO_SLIDES = [
 export const HOST_INSTITUTE_SLIDES = [
   {
     title: "Campus",
-    subtitle: "Vignana Bharathi Institute of Technology (Autonomous) · Counseling Code: Vignana Bharathi Institute of Technology",
+    subtitle: "Vignana Bharathi Institute of Technology (Autonomous) · Counseling Code: VBIT",
     src: "/images/main.png",
   },
   {

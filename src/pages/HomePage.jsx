@@ -159,8 +159,7 @@ export function HomePage() {
               <p>
                 Hosted at{" "}
                 <strong className="font-medium text-[#111827]">
-                  Vignana Bharathi Institute of Technology (Vignana Bharathi Institute of Technology), Ghatkesar,
-                  Medchal
+                  Vignana Bharathi Institute of Technology
                 </strong>{" "}
                 from{" "}
                 <strong className="font-medium text-[#111827]">December 28–29, 2027</strong>, the

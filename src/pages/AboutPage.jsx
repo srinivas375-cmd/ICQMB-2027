@@ -36,7 +36,7 @@ export function AboutPage() {
               <p>
                 Established in 2004,{" "}
                 <strong className="font-medium text-[#111827]">
-                  Vignana Bharathi Institute of Technology (Vignana Bharathi Institute of Technology)
+                  Vignana Bharathi Institute of Technology
                 </strong>{" "}
                 is a premier autonomous engineering institution located at Aushapur, Ghatkesar,
                 Hyderabad, Telangana. Accredited by{" "}

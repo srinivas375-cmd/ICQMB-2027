@@ -95,9 +95,9 @@ export function Navbar() {
               className="h-16 w-16 sm:h-20 sm:w-20 lg:h-24 lg:w-24 rounded-full object-contain border border-slate-900/10 bg-white flex-shrink-0"
             />
             <img
-              src="/images/Vignana Bharathi Institute of Technology-banner.jpg"
+              src="/images/vbit-banner.jpg"
               alt="Vignana Bharathi Institute of Technology"
-              className="h-14 sm:h-20 lg:h-24 w-auto max-w-full object-contain"
+              className="h-14 sm:h-20 lg:h-24 w-auto object-contain flex-shrink-0"
             />
           </Link>
 
