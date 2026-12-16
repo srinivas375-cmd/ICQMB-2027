@@ -34,9 +34,9 @@ export function HomePage() {
             <div className="lg:col-span-6 space-y-6">
               <div className="flex items-center gap-4">
                 <img
-                  src="/images/icqmb-logo.svg"
+                  src="/images/icqmb-logo.jpg"
                   alt="ICQMB 2027 Crest"
-                  className="h-24 w-24 rounded-full bg-white border border-slate-900/10 object-contain flex-shrink-0"
+                  className="h-24 w-24 rounded-full bg-white border border-slate-900/10 object-cover flex-shrink-0"
                 />
                 <div>
                   <h1 className="text-4xl sm:text-5xl font-semibold tracking-tight leading-none text-[#111827]">

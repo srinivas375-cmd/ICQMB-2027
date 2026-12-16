@@ -495,10 +495,20 @@ export const GUIDELINES_CONTENT = {
     subtitle: "Submission Process, Manuscript Preparation & Ethics Policy",
     intro:
       "Please read these instructions carefully before preparing and submitting your manuscript to ICQMB 2027. All submissions follow Atlantis Press / Springer Nature editorial and misconduct policies.",
-    publisherLink: {
-      label: "Publisher Guidelines (Atlantis Press / Springer Nature)",
-      href: "https://www.atlantis-press.com/policies",
-    },
+    templateDownloads: [
+      {
+        label: "LaTeX Template",
+        href: "/templates/LaTex_Package.zip",
+        fileName: "LaTex_Package.zip",
+        variant: "latex",
+      },
+      {
+        label: "Word Template",
+        href: "/templates/Word_Template.zip",
+        fileName: "Word_Template.zip",
+        variant: "word",
+      },
+    ],
     steps: [
       {
         step: "1",

@@ -10,9 +10,9 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <img
-                src="/images/icqmb-logo.svg"
+                src="/images/icqmb-logo.jpg"
                 alt="ICQMB 2027"
-                className="h-12 w-12 rounded-full bg-white object-contain border border-white/15 flex-shrink-0"
+                className="h-12 w-12 rounded-full bg-white object-cover border border-white/15 flex-shrink-0"
               />
               <div>
                 <h2 className="text-lg font-semibold tracking-tight">

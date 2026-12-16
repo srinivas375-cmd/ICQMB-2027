@@ -90,9 +90,9 @@ export function Navbar() {
         <div className="max-w-[1440px] mx-auto flex flex-row items-center justify-between gap-3 sm:gap-5 flex-nowrap">
           <Link to="/" className="flex items-center gap-3 sm:gap-4 min-w-0 justify-start">
             <img
-              src="/images/icqmb-logo.svg"
+              src="/images/icqmb-logo.jpg"
               alt="ICQMB 2027 Logo"
-              className="h-16 w-16 sm:h-20 sm:w-20 lg:h-24 lg:w-24 rounded-full object-contain border border-slate-900/10 bg-white flex-shrink-0"
+              className="h-16 w-16 sm:h-20 sm:w-20 lg:h-24 lg:w-24 rounded-full object-cover border border-slate-900/10 bg-white flex-shrink-0"
             />
             <img
               src="/images/vbit-banner.jpg"
@@ -183,7 +183,6 @@ export function Navbar() {
           <div className="xl:hidden flex items-center justify-between w-full">
             <Link to="/" className="flex items-center gap-2">
               <span className="text-white font-semibold text-sm">{CONFERENCE_INFO.shortName}</span>
-              <span className="text-white/75 text-xs tabular-nums">{CONFERENCE_INFO.dates}</span>
             </Link>
             <button
               type="button"
