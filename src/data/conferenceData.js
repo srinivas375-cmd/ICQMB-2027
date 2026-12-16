@@ -280,6 +280,7 @@ export const COMMITTEE_GROUPS = [
       { name: "Mrs. Nakka Haripriya", title: "Organizing Committee, VBIT" },
       { name: "Mrs. K. Spandana", title: "Organizing Committee, VBIT" },
       { name: "Mr. S. Vamshi Krushna", title: "Organizing Committee, VBIT" },
+      { name: "Mr. M. Praveen", title: "Organizing Committee, VBIT" },
     ],
   },
   {
