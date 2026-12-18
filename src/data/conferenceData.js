@@ -367,23 +367,6 @@ export const COMMITTEE_GROUPS = [
   },
 ];
 
-export const PUBLICATION_PARTNERS = [
-  {
-    name: "Atlantis Press (Part of Springer Nature)",
-    src: "/images/partner-atlantis.png",
-    role: "Proceedings Publisher",
-    detail:
-      "Accepted and presented papers are considered for open-access conference proceedings (Advances in Intelligent Systems and Research), published with an ISBN.",
-  },
-  {
-    name: "Springer",
-    src: "/images/partner-springer.png",
-    role: "Technical & Review Platform",
-    detail:
-      "Manuscript submission and peer-review workflows follow Springer / Atlantis Press editorial quality and ethical standards.",
-  },
-];
-
 export const KEYNOTE_SPEAKERS = {
   international: [
     {
@@ -504,7 +487,7 @@ export const GUIDELINES_CONTENT = {
     highlight: "Guidelines",
     subtitle: "Submission Process, Manuscript Preparation & Ethics Policy",
     intro:
-      "Please read these instructions carefully before preparing and submitting your manuscript to ICQMB 2027. All submissions follow Atlantis Press / Springer Nature editorial and misconduct policies.",
+      "Please read these instructions carefully before preparing and submitting your manuscript to ICQMB 2027. All submissions follow conference editorial and misconduct policies.",
     templateDownloads: [
       {
         label: "LaTeX Template",
@@ -523,7 +506,7 @@ export const GUIDELINES_CONTENT = {
       {
         step: "1",
         title: "Prepare",
-        body: "Format your paper using the publisher's template (Atlantis Press / Springer Nature). Papers must be in English and submitted as a PDF.",
+        body: "Format your paper using the official conference template. Papers must be in English and submitted as a PDF.",
       },
       {
         step: "2",
@@ -544,7 +527,7 @@ export const GUIDELINES_CONTENT = {
     sections: [
       {
         heading: "1. Length & Structure",
-        body: "The manuscript must be 8 to 12 pages formatted strictly using the Atlantis Press / Springer Nature template. Include title, abstract, keywords, methodology, results, and references.",
+        body: "The manuscript must be 8 to 12 pages formatted strictly using the official conference template. Include title, abstract, keywords, methodology, results, and references.",
       },
       {
         heading: "2. Originality & Plagiarism",
@@ -570,11 +553,7 @@ export const GUIDELINES_CONTENT = {
     highlight: "Guidelines",
     subtitle: "Publication Ethics & Responsibilities of Track Chairs and Editors",
     intro:
-      "Track chairs and proceedings editors uphold fair, unbiased, and timely evaluation across all submissions in Quantum-Enabled Machine Learning and Big Data Analytics for Data Science, in alignment with Atlantis Press / Springer Nature policies.",
-    publisherLink: {
-      label: "Publisher Ethics & Policies",
-      href: "https://www.atlantis-press.com/policies",
-    },
+      "Track chairs and proceedings editors uphold fair, unbiased, and timely evaluation across all submissions in Quantum-Enabled Machine Learning and Big Data Analytics for Data Science.",
     sections: [
       {
         heading: "1. Fair & Impartial Editorial Decisions",
@@ -601,10 +580,6 @@ export const GUIDELINES_CONTENT = {
     subtitle: "Ethical Conduct, Confidentiality & Independent Peer Assessment",
     intro:
       "Every ICQMB 2027 submission undergoes at least three independent peer reviews. Reviewers safeguard scientific rigor through objective, confidential, and constructive evaluation.",
-    publisherLink: {
-      label: "Publisher Peer-Review Policies",
-      href: "https://www.atlantis-press.com/policies",
-    },
     sections: [
       {
         heading: "1. Confidentiality & Privileged Access",
@@ -631,14 +606,10 @@ export const GUIDELINES_CONTENT = {
     subtitle: "Independent Multi-Reviewer Evaluation & Best Paper Award Guidelines",
     intro:
       "Every paper submitted to ICQMB 2027 receives at least three independent peer reviews to ensure technical quality, originality, and eligibility for proceedings publication and Best Paper Awards.",
-    publisherLink: {
-      label: "Atlantis Press / Springer Nature Policies",
-      href: "https://www.atlantis-press.com/policies",
-    },
     sections: [
       {
         heading: "Stage 1: Plagiarism & Template Screening",
-        body: "Submissions are screened for plagiarism, self-plagiarism, and compliance with the 8–12 page Atlantis Press / Springer Nature formatting template.",
+        body: "Submissions are screened for plagiarism, self-plagiarism, and compliance with the 8–12 page official conference formatting template.",
       },
       {
         heading: "Stage 2: Minimum Three Independent Peer Reviews",

@@ -3,7 +3,6 @@ import {
   CONFERENCE_INFO,
   HERO_SLIDES,
   HOST_INSTITUTE_SLIDES,
-  PUBLICATION_PARTNERS,
 } from "../data/conferenceData";
 import { Reveal } from "../components/Reveal";
 
@@ -136,42 +135,6 @@ export function HomePage() {
                 two-day conference features keynote lectures, peer-reviewed technical sessions,
                 workshops, and industry-academia panels.
               </p>
-            </div>
-          </Reveal>
-        </div>
-      </section>
-
-      {/* Proceedings, Indexing & Technical Partners (above Important Dates) */}
-      <section className="py-12 sm:py-16 bg-white border-t border-slate-900/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <Reveal>
-            <div className="mb-8">
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#111827] tracking-tight">
-                Indexing &amp; Technical Partners
-              </h2>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {PUBLICATION_PARTNERS.map((partner) => (
-                <div key={partner.name} className="flex flex-col gap-4">
-                  <div className="h-36 sm:h-40 flex items-center justify-center px-4">
-                    <img
-                      src={partner.src}
-                      alt={partner.name}
-                      className="max-h-32 sm:max-h-36 w-auto max-w-full object-contain"
-                    />
-                  </div>
-                  <div className="bg-[#f5f7fa] p-6 rounded-2xl border border-slate-900/10 flex-1">
-                    <p className="text-xs font-medium text-[#0b63b8] mb-1">{partner.role}</p>
-                    <h3 className="text-base font-semibold text-[#111827] mb-2">
-                      {partner.name}
-                    </h3>
-                    <p className="text-xs sm:text-sm text-[#4b5565] leading-relaxed">
-                      {partner.detail}
-                    </p>
-                  </div>
-                </div>
-              ))}
             </div>
           </Reveal>
         </div>

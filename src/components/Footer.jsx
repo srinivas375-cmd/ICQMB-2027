@@ -109,37 +109,29 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold text-white mb-3">
-              Indexing &amp; Technical Partners
-            </h3>
-            <p className="text-xs text-white/75 mb-4 leading-relaxed">
-              Proceedings published in association with Atlantis Press (Part of Springer Nature).
-            </p>
-            <div className="flex items-center gap-5 mb-5">
-              <img
-                src="/images/partner-atlantis.png"
-                alt="Atlantis Press - Part of Springer Nature"
-                className="h-12 w-auto object-contain"
-              />
-              <img
-                src="/images/partner-springer.png"
-                alt="Springer"
-                className="h-10 w-auto object-contain"
-              />
-            </div>
-            <div className="flex flex-wrap gap-2 text-xs text-white/80 font-medium">
-              <Link to="/technical-tracks" className="hover:text-white transition-colors">
-                Tracks
-              </Link>
-              <span>·</span>
-              <Link to="/author-guidelines" className="hover:text-white transition-colors">
-                Author Guidelines
-              </Link>
-              <span>·</span>
-              <Link to="/registration" className="hover:text-white transition-colors">
-                Registration
-              </Link>
-            </div>
+            <h3 className="text-sm font-medium text-white mb-4">Quick Links</h3>
+            <ul className="space-y-2.5 text-xs sm:text-sm text-white/80 font-medium">
+              <li>
+                <Link to="/technical-tracks" className="hover:text-white transition-colors">
+                  Technical Tracks
+                </Link>
+              </li>
+              <li>
+                <Link to="/important-dates" className="hover:text-white transition-colors">
+                  Important Dates
+                </Link>
+              </li>
+              <li>
+                <Link to="/author-guidelines" className="hover:text-white transition-colors">
+                  Author Guidelines
+                </Link>
+              </li>
+              <li>
+                <Link to="/registration" className="hover:text-white transition-colors">
+                  Registration
+                </Link>
+              </li>
+            </ul>
           </div>
         </div>
 
